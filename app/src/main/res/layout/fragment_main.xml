@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:paddingBottom="90dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name_display"
+            android:textColor="#FFCC00"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_gravity="center"
+            android:layout_marginBottom="30dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/user_label"
+            android:textColor="#888"
+            android:textSize="12sp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="40dp">
+
+            <EditText
+                android:id="@+id/etUser"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textColor="#FFF"
+                android:backgroundTint="#FFCC00"
+                android:hint="@string/user_hint" />
+
+            <Button
+                android:id="@+id/btnSave"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_save"
+                android:textSize="10sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#333"/>
+        </LinearLayout>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:layout_marginBottom="10dp">
+
+            <Button
+                android:id="@+id/btnCustom"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="@string/btn_custom"
+                android:textColor="#FFF"
+                android:backgroundTint="@color/btn_default_tint"/>
+
+            <ProgressBar
+                android:id="@+id/progressCustom"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_gravity="center_vertical|start"
+                android:layout_marginStart="16dp"
+                android:indeterminateTint="#FFFFFF"
+                android:visibility="gone"/>
+
+        </FrameLayout>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:layout_marginBottom="16dp">
+
+            <Button
+                android:id="@+id/btnLevel1_1"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:backgroundTint="@color/btn_green_tint"
+                android:textColor="#FFF"
+                android:text="@string/btn_level1_1" />
+
+            <ProgressBar
+                android:id="@+id/progressLevel1_1"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_gravity="center_vertical|start"
+                android:layout_marginStart="16dp"
+                android:indeterminateTint="#FFFFFF"
+                android:visibility="gone"/>
+
+        </FrameLayout>
+
+        <!-- ── SELECTOR DE TAMAÑO ─────────────────────────────── -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/level_size_label"
+            android:textColor="#CCCCCC"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="10dp"/>
+
+        <LinearLayout
+            android:id="@+id/layoutSizeSelector"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:orientation="horizontal"
+            android:layout_marginBottom="14dp"
+            android:background="@drawable/bg_size_selector"
+            android:padding="4dp">
+
+            <TextView
+                android:id="@+id/btnSizeSmall"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:text="@string/size_small"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:background="@drawable/bg_size_option_selected"
+                android:textColor="#000000"/>
+
+            <TextView
+                android:id="@+id/btnSizeMedium"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:text="@string/size_medium"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:background="@drawable/bg_size_option_unselected"
+                android:textColor="#888888"/>
+
+            <TextView
+                android:id="@+id/btnSizeLarge"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:text="@string/size_large"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:background="@drawable/bg_size_option_unselected"
+                android:textColor="#888888"/>
+
+        </LinearLayout>
+        <!-- ──────────────────────────────────────────────────── -->
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:layout_marginBottom="10dp">
+
+            <Button
+                android:id="@+id/btnTraditional"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:backgroundTint="@color/btn_yellow_tint"
+                android:textColor="#000"
+                android:text="@string/btn_traditional" />
+
+            <ProgressBar
+                android:id="@+id/progressTraditional"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_gravity="center_vertical|start"
+                android:layout_marginStart="16dp"
+                android:indeterminateTint="#000000"
+                android:visibility="gone"/>
+
+        </FrameLayout>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:layout_marginBottom="10dp">
+
+            <Button
+                android:id="@+id/btnKaizo"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:backgroundTint="@color/btn_red_tint"
+                android:textColor="#FFF"
+                android:text="@string/btn_kaizo" />
+
+            <ProgressBar
+                android:id="@+id/progressKaizo"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_gravity="center_vertical|start"
+                android:layout_marginStart="16dp"
+                android:indeterminateTint="#FFFFFF"
+                android:visibility="gone"/>
+
+        </FrameLayout>
+
+    </LinearLayout>
+</ScrollView>

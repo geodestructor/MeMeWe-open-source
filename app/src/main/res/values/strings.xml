@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MeMeWe</string>
+    <string name="user_hint">Nombre de usuario</string>
+    <string name="tab_create">Crear</string>
+    <string name="tab_settings">Ajustes</string>
+    <string name="settings_title">Ajustes</string>
+    <string name="language_label">Idioma / Language</string>
+    <string name="join_community">Únete a la comunidad</string>
+    <string name="community_moderated_note">Comunidad moderada, 13+</string>
+    <string name="credits_title">Créditos</string>
+    <string name="app_version">MEMEWE v1.0</string>
+
+    <!-- Fragment Main -->
+    <string name="btn_custom">✨ Crear Nivel Personalizado</string>
+    <string name="btn_level1_1">🏰 Crear nivel 1-1</string>
+    <string name="level_size_label">Tamaño del Nivel</string>
+    <string name="btn_traditional">🍄 Generar Nivel Tradicional</string>
+    <string name="btn_kaizo">💀 Generar Nivel Kaizo</string>
+    <string name="size_small">Pequeño</string>
+    <string name="size_medium">Mediano</string>
+    <string name="size_large">Grande</string>
+    <string name="size_label">Tamaño del Nivel</string>
+    <string name="user_label">Configuración de Usuario (USER):</string>
+    <string name="btn_save">GUARDAR</string>
+    <string name="app_name_display">MEMEWE</string>
+    <!-- Download -->
+    <string name="download_success">Archivo Generado con Éxito</string>
+    <string name="btn_download_meme">🖼️ Descargar Imagen</string>
+    <string name="btn_download_swe">DESCARGAR ARCHIVO .SWE</string>
+    <string name="meme_loading">Cargando meme...</string>
+    <string name="btn_download_ready">📥 Descargar Nivel</string>
+
+    <string name="dialog_custom_hint">Ej: Nivel de cueva con pocos fantasmas</string>
+    <string name="dialog_custom_title">✨ Nivel Personalizado</string>
+    <string name="dialog_custom_message">Describe el tema y estilo:</string>
+    <string name="dialog_btn_generate">Generar</string>
+    <string name="dialog_btn_cancel">Cancelar</string>
+
+    <string name="toast_download_success">¡Éxito! Guardado en Descargas como </string>
+    <string name="btn_share_meme">🖼️ Compartir Imagen</string>
+    <string name="btn_share_swe">Compartir Nivel</string>
+    <string name="btn_close">Cerrar</string>
+    <string name="toast_meme_saved">✅ Meme guardado en Galería/Memes</string>
+
+    <string name="error_rate_limit">⚠️ Límite de imágenes alcanzado\nInténtalo más tarde</string>
+    <string name="privacy_policy">Política de Privacidad</string>
+
+    <string name="terms_welcome">¡Bienvenido a MEMEWE! Por favor revisa nuestros términos antes de continuar.</string>
+    <string name="btn_continue">Continuar</string>
+    <string name="terms_of_service">Términos de Servicio</string>
+
+    <string name="btn_preparing">⏳ Preparando nivel...</string>
+    <string name="tv_loading_level">Cargando estructura del nivel…\nPor favor espera…</string>
+    <string name="error_no_data">Error: Sin datos de nivel</string>
+    <string name="error_meme_retry">No se pudo cargar el meme\n(toca para reintentar)</string>
+    <string name="level_preview_title">Vista Previa del Nivel</string>
+    <string name="action_open">Abrir</string>
+</resources>

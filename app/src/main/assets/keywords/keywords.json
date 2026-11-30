@@ -1,0 +1,2686 @@
+{
+  "category_kaizo": [
+    "kaizo", "imposible", "muy dificil", "extremo", "dificil", "dificilisimo", "experto", "maestro", "legendario", "insano", "brutal", "infernal", "demoniaco", "pesadilla", "tortura", "infierno", "sobrehumano", "endiablado",
+    "kaizo", "extreme", "hard", "impossible", "very hard", "difficult", "insane", "demon", "nightmare", "brutal", "expert", "master", "legendary", "hell", "torture", "infernal", "super hard", "ultra hard", "demonic",
+    "kaizo", "impossivel", "muito dificil", "extremo", "dificil", "dificilimo", "insano", "demonio", "pesadelo", "brutal", "infernal", "especialista", "mestre", "lendario", "impossivel", "louco", "demencial", "tortura", "infierno",
+    "kaizo", "невозможно", "очень сложно", "экстремальный", "сложно", "адский", "демонический", "кошмар", "брутальный", "эксперт", "мастер", "легендарный", "пытка", "нечеловеческий", "безумный", "дьявольский", "инфернальный", "сверхсложный", "кошмарный",
+    "kaizo", "不可能", "非常难", "极端", "难", "魔鬼", "噩梦", "专家", "大师", "传奇", "地狱", "折磨", "残酷", "非人", "疯狂", "恶魔", "恐怖", "极难", "超难",
+    "kaizo", "مستحيل", "صعب جدا", "متطرف", "صعب", "شيطاني", "جحيم", "كابوس", "وحشي", "خبير", "أستاذ", "أسطوري", "تعذيب", "لا إنساني", "مجنون", "جهنمي", "مروع", "صعب للغاية"
+  ],
+
+  "size_small": [
+    "pequeno", "corto", "chico", "breve", "mini", "chiquito", "diminuto", "reducido", "minusculo", "bajo", "escaso", "limitado", "menor", "insignificante", "recojido", "parvo",
+
+    "small", "short", "little", "tiny", "mini", "brief",
+    "compact", "minor", "reduced", "limited", "petite",
+    "miniature", "diminutive", "wee", "itsy", "bitsy",
+
+    "pequeno", "curto", "breve", "mini", "diminuto",
+    "reduzido", "baixo", "limitado", "miudo", "menor",
+    "recolhido", "insignificante",
+
+    "маленький", "малый", "короткий", "небольшой", "мини",
+    "крошечный", "крохотный", "низкий", "ограниченный",
+    "мелкий", "коротенький", "малюсенький",
+
+    "小", "短", "迷你", "微", "小型", "细小", "少",
+    "低", "有限", "微小", "短小", "袖珍",
+    "صغير", "قصير", "مصغر", "محدود", "قليل",
+    "منخفض", "دقيق", "ضئيل", "هين", "يسير"
+  ],
+  "size_large": [
+    "grande", "largo", "enorme", "extenso", "amplio", "vasto", "inmenso", "gigante", "colosal", "masivo", "dilatado", "prolongado", "grandioso", "descomunal", "monumental", "expandido", "grandote", "larguisimo", "super largo", "extra grande",
+    "large", "long", "huge", "big", "enormous", "massive", "giant", "colossal", "immense", "vast", "extensive", "lengthy", "expansive", "grand", "monumental", "gigantic", "tremendous", "sprawling", "oversized", "extended", "extra long", "super large",
+    "grande", "longo", "enorme", "extenso", "amplo", "vasto", "imenso", "gigante", "colossal", "macico", "dilatado", "prolongado", "grandioso", "descomunal", "expandido", "grandao", "longuissimo", "super longo", "extra grande",
+    "большой", "длинный", "огромный", "крупный", "обширный", "массивный", "гигантский", "колоссальный", "громадный", "протяженный", "расширенный", "масштабный", "широкий", "великий", "исполинский", "длиннющий", "сверхдлинный", "очень большой",
+    "大", "长", "巨大", "大型", "广大", "宽阔", "漫长", "宏大", "庞大", "广阔", "超大", "很长", "巨大化", "扩展", "拉长", "超大型", "宏伟", "辽阔", "巨大无比", "非常长",
+    "كبير", "طويل", "ضخم", "واسع", "عملاق", "هائل", "شاسع", "ممتد", "كبير جدا", "طويل جدا", "ضخم جدا", "كبير الحجم", "واسع النطاق", "متسع", "فسيح", "جبار", "كبير للغاية", "طويل للغاية"
+  ],
+
+  "gamestyle_smb": [
+    "smb", "mario bros 1", "mario bros original", "apariencia 0", "estilo 0", "gamestyle 0",
+    "mario bros", "mario bros clasico", "super mario bros", "mario 1", "smb1", "super mario 1",
+    "mario clasico", "mario original", "nes mario", "mario retro", "mario antiguo", "estilo nes",
+    "mario basico", "mario primigenio", "mario de siempre", "mario 8 bits", "marrito bros", "marrito 1",
+    "mariano 1",
+
+    "smb", "super mario bros", "classic mario", "mario bros 1", "mario 1", "original mario",
+    "smb1", "super mario 1", "classic mario bros", "nes mario", "retro mario", "old school mario",
+    "mario vintage", "mario legacy", "mario classic", "original smb", "8 bit mario", "smb classic",
+
+    "smb", "super mario bros", "mario bros classico", "mario 1", "mario original", "smb1",
+    "super mario 1", "classico mario", "mario clasico", "nes mario", "mario retro", "mario antigo",
+    "estilo nes", "mario classico", "smb original", "mario primario", "mario 8 bits",
+
+    "smb", "супер марио", "классический марио", "марио 1", "оригинальный марио", "супер марио 1",
+    "ретро марио", "марио нэс", "классика марио", "старый марио", "марио bros", "smb1",
+    "оригинал марио", "нэс марио", "марио 8 бит", "марио классика",
+
+    "smb", "超级马里奥", "经典马里奥", "马里奥1", "原版马里奥", "超级马里奥1", "复古马里奥",
+    "马里奥初代", "老马里奥", "nes马里奥", "smb1", "马里奥兄弟", "经典smb", "初代马里奥兄弟",
+    "马里奥原始版", "8位马里奥",
+
+    "smb", "سوبر ماريو", "ماريو كلاسيك", "ماريو 1", "ماريو الأصلي", "سوبر ماريو 1", "ماريو ريترو",
+    "ماريو القديم", "ماريو نيس", "ماريو الكلاسيكي", "smb1", "ماريو برذرز", "سوبر ماريو الكلاسيكي",
+    "الماريو الأصلي", "ماريو 8 بت", "ماريو التراثي"
+  ],
+  "gamestyle_smb3": [
+    "smb3", "mario bros 3", "mario 3", "super mario bros 3", "super mario 3", "smb 3",
+    "mario bros tres", "mario tres", "estilo 1", "gamestyle 1", "apariencia 1",
+    "estilo smb3", "mario bros 3 clasico", "smb3 clasico", "mario 3 nes",
+    "mario retro 3", "super mario 3 original", "juego 3", "mario tercero", "version 3",
+    "marrito 3", "marrito bros 3", "mariano 3", "mariano bros 3",
+
+    "smb3", "super mario bros 3", "mario bros 3", "mario 3", "super mario 3", "smb 3",
+    "mario bros three", "mario three", "style 1", "gamestyle 1", "appearance 1",
+    "smb3 style", "classic smb3", "mario 3 nes", "retro mario 3", "super mario 3 original",
+    "game 3", "mario third", "version 3",
+
+    "smb3", "super mario bros 3", "mario bros 3", "mario 3", "super mario 3", "smb 3",
+    "mario bros tres", "mario tres", "estilo 1", "gamestyle 1", "aparencia 1",
+    "estilo smb3", "mario bros 3 classico", "smb3 classico", "mario 3 nes",
+    "mario retro 3", "super mario 3 original", "jogo 3", "mario terceiro", "versao 3",
+
+    "smb3", "супер марио 3", "марио 3", "супер марио брос 3", "smb 3",
+    "марио 3 нэс", "классический марио 3", "стиль 1", "геймстайл 1", "внешний вид 1",
+    "ретро марио 3", "старый марио 3", "оригинальный марио 3", "игра 3", "марио третий", "версия 3",
+
+    "smb3", "超级马里奥3", "马里奥3", "超级马里奥兄弟3", "马里奥三代", "smb 3",
+    "风格1", "游戏风格1", "外观1", "经典马里奥3", "nes马里奥3", "复古马里奥3",
+    "马里奥3原版", "游戏3", "马里奥第三部", "第三作马里奥", "马里奥3代风格",
+
+    "smb3", "سوبر ماريو 3", "ماريو 3", "سوبر ماريو برذرز 3", "smb 3",
+    "أسلوب 1", "ستايل 1", "مظهر 1", "ماريو 3 كلاسيك", "ماريو 3 ريترو", "ماريو 3 نيس",
+    "ماريو 3 أصلي", "لعبة 3", "ماريو الثالث", "الإصدار 3", "ماريو 3 القديم", "سوبر ماريو 3 الأصلي"
+  ],
+  "gamestyle_smw": [
+    "smw", "mario world", "super mario world", "super mario 4", "mario bros 4", "snes mario",
+    "mario 16 bits", "mario 16 bit", "estilo 2", "gamestyle 2", "apariencia 2",
+    "mario world clasico", "mario 1990", "mario cuatro", "version world", "snes mario world",
+    "super mario world original", "mario snes", "mario 4 snes", "marrito world", "super mariano world",
+    "super marrito world", "mariano world", "marrito 4", "mario 4",
+
+    "smw", "mario world", "super mario world", "super mario 4", "mario bros 4", "snes mario",
+    "mario 16 bit", "mario 16 bits", "style 2", "gamestyle 2", "appearance 2",
+    "classic mario world", "mario 1990", "mario four", "version world", "snes mario world",
+    "super mario world original", "mario snes", "mario 4 snes",
+
+    "smw", "mario world", "super mario world", "super mario 4", "mario bros 4", "snes mario",
+    "mario 16 bits", "mario 16 bit", "estilo 2", "gamestyle 2", "aparencia 2",
+    "mario world classico", "mario 1990", "mario quatro", "versao world", "snes mario world",
+    "super mario world original", "mario snes", "mario 4 snes",
+
+    "smw", "супер марио уорлд", "марио уорлд", "супер марио 4", "супер марио 4 snes",
+    "snes марио", "марио 16 бит", "марио 16 бит snes", "стиль 2", "геймстайл 2", "внешний вид 2",
+    "классический марио уорлд", "марио 1990", "марио четыре", "версия world", "snes марио уорлд",
+    "супер марио уорлд оригинал", "марио snes", "марио 4 snes",
+
+    "smw", "超级马里奥世界", "马里奥世界", "超级马里奥4", "超级马里奥4代", "snes马里奥",
+    "16位马里奥", "马里奥16位", "风格2", "游戏风格2", "外观2", "经典马里奥世界", "马里奥1990",
+    "马里奥第四部", "world版马里奥", "snes马里奥世界", "超级马里奥世界原版", "马里奥snes",
+    "马里奥4snes",
+
+    "smw", "سوبر ماريو ورلد", "ماريو ورلد", "سوبر ماريو 4", "سوبر ماريو 4 سنيس", "سوبر نينتندو ماريو",
+    "ماريو 16 بت", "ماريو 16 بت سنيس", "أسلوب 2", "ستايل 2", "مظهر 2", "ماريو ورلد كلاسيك", "ماريو 1990",
+    "ماريو الرابع", "إصدار world", "سوبر نينتندو ماريو ورلد", "سوبر ماريو ورلد أصلي", "ماريو سنيس",
+    "ماريو 4 سنيس"
+  ],
+  "gamestyle_nsmbu": [
+    "nsmbu", "new super mario bros u", "mario bros u", "super mario u", "mario u", "new mario bros u",
+    "mario wii u", "mario switch", "mario hd", "estilo 3", "gamestyle 3", "apariencia 3",
+    "nuevo super mario", "mario bros u deluxe", "nsmbu deluxe", "mario u deluxe", "super mario bros u",
+    "mario bros u nuevo", "mario u nuevo", "super mario u deluxe", "mario 5", "mario bros u delux",
+    "marrito bros u", "mariano bros u",
+
+    "nsmbu", "new super mario bros u", "super mario bros u", "mario bros u", "super mario u", "mario u",
+    "new mario bros u", "mario wii u", "mario switch", "mario hd", "style 3", "gamestyle 3", "appearance 3",
+    "new super mario", "nsmbu deluxe", "mario u deluxe", "super mario bros u deluxe", "new mario bros u deluxe",
+    "nsmbud", "mario bros u new", "mario u new", "mario 5", "mario bros u delux",
+
+    "nsmbu", "new super mario bros u", "super mario bros u", "mario bros u", "super mario u", "mario u",
+    "new mario bros u", "mario wii u", "mario switch", "mario hd", "estilo 3", "gamestyle 3", "aparencia 3",
+    "novo super mario", "nsmbu deluxe", "mario u deluxe", "super mario bros u deluxe", "new mario bros u deluxe",
+    "nsmbud", "mario bros u novo", "mario u novo", "mario 5", "mario bros u delux",
+
+    "nsmbu", "супер марио u", "марио u", "нью супер марио", "марио wii u", "марио switch", "марио hd",
+    "стиль 3", "геймстайл 3", "внешний вид 3", "nsmbu делюкс", "марио u deluxe", "супер марио bros u",
+    "new super mario bros u", "марио bros u", "новый супер марио", "марио пятый", "nsmbud",
+    "супер марио u deluxe", "марио u новый", "марио bros u новый",
+
+    "nsmbu", "新超级马里奥兄弟u", "超级马里奥兄弟u", "马里奥兄弟u", "超级马里奥u", "马里奥u",
+    "新马里奥兄弟u", "马里奥wii u", "马里奥switch", "马里奥hd", "风格3", "游戏风格3", "外观3",
+    "新超级马里奥", "nsmbu豪华版", "马里奥u豪华版", "超级马里奥兄弟u豪华版", "new super mario bros u",
+    "马里奥兄弟u", "第五代马里奥", "nsmbud", "超级马里奥u豪华版", "马里奥u新版",
+
+    "nsmbu", "سوبر ماريو يو", "ماريو يو", "نيو سوبر ماريو", "ماريو wii u", "ماريو switch", "ماريو hd",
+    "أسلوب 3", "ستايل 3", "مظهر 3", "nsmbu ديلوكس", "ماريو يو deluxe", "سوبر ماريو برذرز يو",
+    "new super mario bros u", "ماريو برذرز يو", "نيو سوبر ماريو برذرز يو", "ماريو الخامس", "nsmbud",
+    "سوبر ماريو يو deluxe", "ماريو يو الجديد", "ماريو برذرز يو الجديد"
+  ],
+
+  "theme_underwater": [
+    "agua", "submarino", "mar", "oceano", "acuatico", "sumergido", "fondo marino", "bajo el agua",
+    "peces", "coral", "bucear", "natacion", "rio", "lago", "marino", "nadar", "buceo", "sumergible",
+    "agua marina", "oceano profundo", "nivel acuatico", "sumergir", "profundidad", "corriente",
+    "marea", "arrecife", "abismo", "acuifero", "hidro", "naufragio", "bajoelagua", "tema acuatico",
+
+    "water", "underwater", "submarine", "sea", "ocean", "aquatic", "submerged", "deep sea",
+    "fish", "coral", "dive", "swimming", "river", "lake", "marine", "swim", "diving",
+    "submersible", "saltwater", "ocean floor", "aquatic theme", "beneath waves", "depths",
+    "current", "tide", "reef", "abyss", "hydro", "shipwreck", "aqua", "underwater level",
+
+    "agua", "submarino", "mar", "oceano", "aquatico", "submerso", "fundo do mar", "sob a agua",
+    "peixes", "coral", "mergulho", "natacao", "rio", "lago", "marinho", "nadar", "mergulho",
+    "submersivel", "agua salgada", "oceano profundo", "nivel aquatico", "mergulhar", "profundidade",
+    "corrente", "mare", "recife", "abismo", "nafragio", "aqua", "tema aquatico",
+
+    "вода", "под водой", "подводный", "море", "океан", "подводный мир", "глубина", "рыба",
+    "коралл", "дайвинг", "плавание", "река", "озеро", "морской", "плавать", "погружение",
+    "подводная лодка", "соленая вода", "океанское дно", "водный уровень", "глубины", "течение",
+    "прилив", "риф", "бездна", "гидро", "кораблекрушение", "аква", "подводная тема",
+
+    "水", "水下", "潜水", "海", "海洋", "水下世界", "深水", "鱼", "珊瑚", "潜水",
+    "游泳", "河流", "湖泊", "海洋", "水下关卡", "海底", "水关", "潜水主题", "水下探险",
+    "海洋深处", "水中", "深度", "洋流", "潮汐", "礁石", "深渊", "沉船", "水族", "水底", "深海",
+
+    "ماء", "تحت الماء", "غواصة", "بحر", "محيط", "عالمي تحت الماء", "أعماق البحار", "سمك",
+    "مرجان", "غوص", "سباحة", "نهر", "بحيرة", "بحري", "سباحة", "غوص", "غواصة", "ماء مالح",
+    "قاع المحيط", "مستوى مائي", "أعماق", "تيار", "مد وجزر", "شعاب", "هاوية", "حطام سفينة",
+    "أكوا", "تحت السطح", "موضوع مائي"
+  ],
+  "theme_castle": [
+    "castillo", "fortaleza", "mazmorra", "lava", "volcan", "fuego", "magma", "torre", "fuerte", "calabozo",
+    "infierno", "ardiente", "volcanico", "fortificacion", "guarida", "palacio", "ciudadela",
+    "donjon", "castillo de bowser", "castillo bowser",
+
+    "castle", "fortress", "dungeon", "lava", "fire", "magma", "tower", "keep", "stronghold",
+    "hell", "fiery", "volcanic", "fortification", "lair", "palace", "citadel", "donjon",
+    "bowser's castle", "bowser castle", "castle level",
+
+    "castelo", "fortaleza", "masmorra", "lava", "fogo", "magma", "torre", "forte", "calabouco",
+    "inferno", "ardente", "vulcanico", "fortificacao", "guarida", "palacio", "cidadela",
+    "donjon", "castelo do bowser", "castelo bowser",
+
+    "замок", "крепость", "подземелье", "лава", "огонь", "магма", "башня", "форт", "боузер",
+    "огненный", "вулканический", "цитадель", "дворец", "убежище", "логово", "донжон", "каменный",
+    "жаркий", "замок боузера", "уровень замок",
+
+    "城堡", "要塞", "地牢", "熔岩", "火焰", "岩浆", "塔楼", "堡垒", "库巴", "地狱", "火山",
+    "据点", "库巴城堡", "暗黑城", "石制", "炎热", "火焰关", "火焰城堡", "岩浆关",
+
+    "قلعة", "حصن", "زنزانة", "حمم", "نار", "ماغما", "برج", "بووزر", "كوبات", "جهنم", "ناري",
+    "معقل", "مقر", "لهب", "صخري", "حار", "قلعة بووزر", "قلعة الشرير", "مرحلة قلعة"
+  ],
+  "theme_desert": [
+    "desierto", "arena", "calor", "seco", "cactus", "dunas", "oasis", "arido", "sahara", "arenoso",
+    "sol", "tierra seca", "pedregal", "calido", "terroso", "secano", "desertico",
+
+    "desert", "sand", "heat", "dry", "cactus", "dunes", "oasis", "arid", "sahara", "rocky",
+    "sandy", "sun", "dry land", "desert theme", "hot", "dusty", "barren", "wasteland",
+
+    "deserto", "areia", "calor", "seco", "cacto", "dunas", "oasis", "arido", "saara", "arenoso",
+    "sol", "terra seca", "pedregoso", "quente", "empoeirado", "secano", "desertico",
+
+    "пустыня", "песок", "жара", "сухо", "кактус", "дюны", "оазис", "засуха", "песчаный",
+    "солнце", "сухая земля", "камни", "жаркий", "пыльный", "безводный", "пустынный",
+
+    "沙漠", "沙子", "炎热", "干燥", "仙人掌", "沙丘", "绿洲", "干旱", "沙地", "太阳",
+    "干旱地带", "岩石", "炎热", "尘土", "荒芜", "沙漠主题",
+
+    "صحراء", "رمال", "حر", "جاف", "صبار", "كثبان", "واحة", "جفاف", "صحراوي", "حار",
+    "مشمس", "أرض جافة", "صخري", "ترابي", "قاحل", "موضوع صحراوي"
+  ],
+  "theme_snow": [
+    "nieve", "hielo", "frio", "invierno", "congelado", "escarcha", "nevado", "ventisca",
+    "carabano", "polar", "blanco", "helado", "frio extremo", "glacial", "nevado", "invernal",
+
+    "snow", "ice", "cold", "winter", "frozen", "frost", "blizzard", "icicle", "polar",
+    "white", "snowy", "freezing", "arctic", "winter theme", "icy", "chilly", "frosted",
+
+    "neve", "gelo", "frio", "inverno", "congelado", "geada", "nevado", "nevasca", "polar",
+    "branco", "congelante", "frio extremo", "glacial", "nevado", "invernal", "gelado",
+
+    "снег", "лед", "холод", "зима", "замерзший", "мороз", "метель", "сосулька", "полярный",
+    "белый", "снежный", "арктика", "льдина", "холодный", "зимний", "морозный", "ледяной",
+
+    "雪", "冰", "寒冷", "冬天", "冻结", "霜", "暴风雪", "冰柱", "极地", "白色",
+    "下雪", "冰冻", "北极", "冬季", "冰雪", "严寒", "霜冻", "冰雪主题",
+
+    "ثلج", "جليد", "برد", "شتاء", "متجمد", "صقيع", "عاصفة ثلجية", "قطبي", "أبيض",
+    "ثلجي", "تجمد", "بارد جدا", "شتوي", "جليدي", "قرص", "صقيع", "موضوع شتوي"
+  ],
+  "theme_forest": [
+    "bosque", "selva", "arboles", "naturaleza", "verde", "hojas", "raices", "musgo",
+    "jungla", "matorral", "frondoso", "madera", "tronco", "hojas verdes", "arbustos", "ramas",
+
+    "forest", "jungle", "woods", "trees", "nature", "green", "leaves", "roots", "moss",
+    "lush", "wood", "trunk", "foliage", "forest theme", "bushes", "vines", "branches", "leafy",
+
+    "floresta", "selva", "arvores", "natureza", "verde", "folhas", "raizes", "musgo",
+    "selva", "frondoso", "madeira", "tronco", "folhagem", "arbustos", "cipos", "galhos", "verdejante",
+
+    "лес", "джунгли", "деревья", "природа", "зеленый", "листья", "корни", "мох", "чаща",
+    "лиственный", "дерево", "ствол", "листва", "кусты", "лианы", "лесной", "ветки", "зелень",
+
+    "森林", "丛林", "树木", "自然", "绿色", "叶子", "树根", "苔藓", "茂密", "木头",
+    "树干", "树叶", "林地", "灌木", "藤蔓", "树枝", "绿叶", "森林主题",
+
+    "غابة", "أدغال", "أشجار", "طبيعة", "أخضر", "أوراق", "جذور", "طحلب", "خشب",
+    "جذع", "ورقي", "شجيرات", "كروم", "فروع", "أوراق خضراء", "غابات كثيفة", "موضوع غابي"
+  ],
+  "theme_ghost": [
+    "embrujado", "terror", "miedo", "spooky", "casa embrujada", "calavera",
+    "muerto", "halloween", "oscuro", "sombras", "espiritu", "aparecido", "vision",
+    "pesadilla", "macabro", "tenebroso", "siniestro", "ultratumba",
+    "encantado", "misterio", "ocultismo", "brujeria", "poltergeist", "alma", "difunto",
+    "sepulcro", "cripta", "catacumba", "espectral", "horror", "pavor", "espanto",
+    "maldito", "demonio", "infernal", "satanico", "hechizo", "maleficio", "maldicion", "conjuro",
+
+    "haunted", "terror", "fear", "spooky", "haunted house", "skull", "dead",
+    "halloween", "dark", "shadows", "spirit", "apparition", "vision", "nightmare",
+    "macabre", "eerie", "sinister", "undead", "paranormal", "specter",
+    "wraith", "ghoulish", "occult", "witchcraft", "poltergeist", "soul", "deceased",
+    "sepulcher", "crypt", "catacomb", "spectral", "horror", "dread", "fright", "cursed",
+    "demon", "infernal", "satanic", "spell", "hex", "curse", "incantation",
+
+    "assombrado", "terror", "medo", "spooky", "casa assombrada", "caveira",
+    "morto", "halloween", "escuro", "sombras", "espirito", "aparecido", "visao",
+    "pesadelo", "macabro", "tenebroso", "sinistro", "sobrenatural",
+    "encantado", "misterio", "ocultismo", "bruxaria", "poltergeist", "defunto",
+    "sepulcro", "cripta", "catacumba", "espectral", "horror", "pavor", "espanto",
+    "amaldicoado", "demonio", "infernal", "satanico", "feitico", "maleficio", "maldicao", "conjuro",
+
+    "привидение", "страшный", "дом с привидениями", "череп", "мертвый",
+    "хэллоуин", "темный", "тени", "дух", "видение", "кошмар", "жуткий", "зловещий",
+    "нежить", "паранормальное", "фантом", "спектр", "ведьма", "колдовство",
+    "ужас", "призрачный", "оккультизм", "полтергейст", "душа", "покойник", "склеп",
+    "крипта", "катакомбы", "спектральный", "ужас", "страх", "проклятый", "демон",
+    "адский", "сатанинский", "заклинание", "порча", "проклятие", "ритуал",
+
+    "幽灵", "闹鬼", "恐怖", "恐惧", "鬼屋", "骷髅", "死亡", "万圣节",
+    "黑暗", "阴影", "灵魂", "幻影", "噩梦", "恐怖", "诡异", "邪恶", "不死",
+    "超自然", "幽灵主题", "鬼怪", "阴森", "神秘", "恐怖关卡", "幽灵屋",
+    "死人", "暗黑", "影子", "精神", "出现", "幻象", "梦魇", "可怕", "阴间",
+    "诡异", "恶魔", "地狱", "撒旦", "咒语", "邪恶魔法", "诅咒", "仪式",
+
+    "مسكون", "رعب", "خوف", "مخيف", "بيت مسكون", "جمجمة", "ميت", "هالوين",
+    "مظلم", "ظلال", "روح", "كابوس", "مرعب", "شنيع", "خارق للطبيعة", "طيف", "شبحي",
+    "ساحر", "سحر", "غموض", "رعب", "بيت الأشباح", "عظم", "موت", "ظلام",
+    "كوابيس", "مخيف جدا", "شرير", "خارق", "طيفي", "غموض", "سحر أسود", "بوليو",
+    "روح", "متوفى", "مقبرة", "سرداب", "مقابر", "طيفي", "فزع", "ملعون", "شيطان",
+    "جحيم", "شيطاني", "تعويذة", "سحر", "لعنة", "طقوس"
+  ],
+  "theme_airship": [
+    "barco volador", "nave", "globo", "avion", "helicoptero", "dirigible", "zeppelin",
+    "aerostato", "vuelo", "aire", "flotante", "levitacion", "alado",
+    "propulsor", "cohete", "jet", "aeronave", "maquina voladora", "plataforma aerea",
+    "nivel aereo", "nube", "viento", "tormenta", "avioneta", "paracaidas", "ala delta",
+    "planador", "vuelo libre", "maquina de volar", "transporte aereo", "viaje por aire",
+    "gran altura", "estratosfera", "avion de combate", "nave espacial",
+    "ovni", "platillo volante", "volador", "aereo", "flotante",
+
+    "airship", "flying ship", "aircraft", "balloon", "airplane", "helicopter",
+    "dirigible", "zeppelin", "aerostat", "flight", "clouds", "air", "floating",
+    "levitation", "winged", "propeller", "rocket", "jet", "spaceship", "flying machine",
+    "aerial platform", "air level", "cloud ship", "wind", "storm", "biplane", "parachute",
+    "glider", "hang glider", "free flight", "flying contraption", "air transport",
+    "high altitude", "stratosphere", "fighter plane", "ufo",
+    "flying saucer", "flyer", "aerial", "hovering",
+
+    "navio voador", "nave", "balao", "aviao", "helicoptero", "dirigivel", "zeppelin",
+    "aerostato", "voo", "ceu", "nuvens", "ar", "flutuante", "levitacao", "alado",
+    "propulsor", "foguete", "jato", "nave espacial", "maquina voadora", "plataforma aerea",
+    "nivel aereo", "nuvem", "vento", "tempestade", "aviaoeta", "paraquedas", "asa delta",
+    "planador", "voo livre", "maquina de voar", "transporte aereo", "viagem pelo ar",
+    "ceu aberto", "alta altitude", "estratosfera", "aviao de combate", "ovni", "disco voador",
+    "voador", "aereo", "flutuante",
+
+    "дирижабль", "воздушный корабль", "летающий корабль", "самолет", "вертолет",
+    "аэростат", "цеппелин", "полет", "небо", "облака", "воздух", "парящий",
+    "левитация", "крылатый", "пропеллер", "ракета", "реактивный самолет",
+    "летательный аппарат", "космический корабль", "летающая машина", "воздушная платформа",
+    "воздушный уровень", "корабль в облаках", "ветер", "шторм", "биплан", "парашют",
+    "дельтаплан", "планер", "свободный полет", "летающая машина", "воздушный транспорт",
+    "путешествие по воздуху", "открытое небо", "высокая высота", "стратосфера",
+    "истребитель", "нло", "летающая тарелка", "летчик", "воздушный", "парящий",
+
+    "飞艇", "天空船", "飞船", "飞机", "直升机", "齐柏林", "气球", "飞行", "天空",
+    "云朵", "空气", "漂浮", "悬浮", "带翼", "螺旋桨", "火箭", "喷气机", "飞行器",
+    "宇宙飞船", "飞行机器", "空中平台", "空中关卡", "云中船", "风", "风暴",
+    "双翼飞机", "降落伞", "滑翔翼", "滑翔机", "自由飞行", "飞行装置", "空中运输",
+    "空中旅行", "开阔天空", "高空", "平流层", "战斗机", "不明飞行物", "飞碟",
+    "飞行器", "空中", "漂浮", "天空船",
+
+    "سفينة هوائية", "سفينة السماء", "سفينة طائرة", "طائرة", "مروحية", "منطاد",
+    "زيبلين", "بالون", "طيران", "سماء", "غيوم", "هواء", "عائم", "طفو", "مجنح",
+    "مروحة", "صاروخ", "نفاث", "مركبة فضائية", "آلة طائرة", "منصة جوية", "مستوى جوي",
+    "سفينة الغيوم", "رياح", "عاصفة", "طائرة ذات جناحين", "مظلة", "جناح شراعي",
+    "طائرة شراعية", "طيران حر", "آلة طائرة", "نقل جوي", "سفر جوي", "سماء مفتوحة",
+    "ارتفاع عالي", "طبقة الستراتوسفير", "طائرة مقاتلة", "جسم طائر مجهول", "طبق طائر",
+    "طائر", "جوي", "عائم", "سفينة السماء"
+  ],
+  "theme_sky": [
+    "cielo", "nubes", "aire", "viento", "pajaros", "volar", "volando", "alto", "altura",
+    "azul", "sol", "arcoiris", "lluvia", "paraguas", "flotante", "levitar", "nuboso",
+    "atmosferico", "estrellas", "dia", "brillante", "paracaidas", "planeador", "alas",
+    "viento fuerte", "ciclón", "tornado", "limpio", "despejado", "cumbre", "cima",
+    "espacio", "galaxia", "cohete", "satelite", "luna", "estrella fugaz",
+
+    "sky", "clouds", "air", "wind", "birds", "fly", "flying", "high", "height",
+    "blue", "sun", "rainbow", "rain", "umbrella", "floating", "levitate", "cloudy",
+    "atmospheric", "stars", "day", "bright", "parachute", "glider", "wings",
+    "strong wind", "cyclone", "tornado", "clear", "sunny", "peak", "summit",
+    "space", "galaxy", "rocket", "satellite", "moon", "shooting star",
+
+    "ceu", "nuvens", "ar", "vento", "passaros", "voar", "voando", "alto", "altura",
+    "azul", "sol", "arco iris", "chuva", "guarda chuva", "flutuante", "levitar",
+    "nublado", "atmosferico", "estrelas", "dia", "brilhante", "paraquedas", "planador",
+    "asas", "vento forte", "ciclone", "limpo", "pico", "espaco", "galaxia", "foguete",
+
+    "небо", "облака", "воздух", "ветер", "птицы", "летать", "высоко", "высота",
+    "синий", "солнце", "радуга", "дождь", "зонт", "парящий", "левитация", "звезды",
+    "день", "яркий", "парашют", "планер", "крылья", "ураган", "ясно", "пик",
+    "вершина", "космос", "галактика", "ракета", "спутник", "луна",
+
+    "天空", "云", "空气", "风", "鸟", "飞", "飞行", "高", "蓝色", "太阳",
+    "彩虹", "雨", "雨伞", "漂浮", "星星", "白天", "明亮", "降落伞", "滑翔机",
+    "翅膀", "风大", "龙卷风", "晴朗", "山峰", "太空", "银河", "火箭", "卫星", "月亮",
+
+    "سماء", "غيوم", "هواء", "رياح", "طيور", "طيران", "طائر", "عال", "ارتفاع", "أزرق",
+    "شمس", "قوس قزح", "مطر", "مظلة", "عائم", "طفو", "غائم", "نجوم", "يوم", "ساطع",
+    "مظلة هبوط", "طائرة شراعية", "أجنحة", "رياح قوية", "إعصار", "صاف", "قمة", "فضاء",
+    "مجرة", "صاروخ", "قمر", "نجمة"
+  ],
+  "theme_underground": [
+    "cueva", "subterraneo", "tunel", "mina", "rocas", "piedra", "oscuridad", "oscuro",
+    "barro", "profundo", "bajo tierra", "caverna", "ecos", "murcielagos",
+    "hongos", "brillo", "cristales", "gemas", "diamante", "escombros", "hoyo", "fosa",
+    "calabozo", "catacumbas", "subterra", "mundo perdido", "raices", "gusanos", "topos",
+    "antros", "laberinto", "carcel", "prision", "tumba", "sepultura",
+
+    "cave", "underground", "tunnel", "mine", "rocks", "stone", "dark", "darkness",
+    "dirt", "deep", "cavern", "echoes", "bats", "fungi", "mushrooms",
+    "glow", "crystals", "gems", "diamond", "debris", "hole", "pit", "dungeon",
+    "catacombs", "roots", "worms", "moles", "labyrinth", "jail", "prison", "tomb",
+    "grave", "buried", "subterranean",
+
+    "caverna", "subterraneo", "tunel", "mina", "rochas", "pedra", "escuridao", "escuro",
+    "barro", "profundo", "sob a terra", "caverna", "ecos", "morcegos",
+    "fungos", "cogumelos", "brilho", "cristais", "gemas", "diamante", "entulho",
+    "buraco", "vala", "masmorra", "catacumbas", "raizes", "minhocas", "toupeiras",
+    "labirinto", "prisao", "tumba", "sepultura", "enterrado",
+
+    "пещера", "подземелье", "туннель", "шахта", "камни", "скала", "темнота",
+    "грязь", "глубоко", "под землей", "эхо", "летучие мыши", "грибы",
+    "свечение", "кристаллы", "драгоценности", "алмаз", "обломки", "яма", "пропасть",
+    "корни", "черви", "кроты", "лабиринт", "тюрьма", "могила", "склеп", "погребенный",
+
+    "洞穴", "地下", "隧道", "矿山", "岩石", "石头", "黑暗", "泥土", "深处",
+    "回音", "蝙蝠", "蘑菇", "发光", "水晶", "宝石", "钻石", "碎石",
+    "坑", "深渊", "迷宫", "监狱", "坟墓", "埋葬", "树根", "蚯蚓", "鼠", "阴暗",
+
+    "كهف", "تحت الأرض", "نفق", "منجم", "صخور", "حجر", "ظلام", "تراب", "طين",
+    "تحت التربة", "صدى", "خفافيش", "فطريات", "توهج", "كريستال", "أحجار كريمة",
+    "ماس", "حطام", "حفرة", "هوية", "زقاق", "سجن", "سجن", "قبور", "مقابر", "مدفون",
+    "جذور", "ديدان", "خلد", "متاهة"
+  ],
+  "theme_beach": [
+    "playa", "costa", "tropical", "arena", "palma", "palmera", "isla", "coco",
+    "concha", "caracola", "gaviota", "verano", "calor", "sol", "olas", "mar",
+    "oceano", "nadar", "traje de bano", "sombrilla", "sombrero", "vacaciones",
+    "resort", "hotel", "tiki", "hula hula", "surf", "tabla", "arena mojada",
+    "cangrejo", "estrella de mar", "pulpo", "agua clara", "turquesa", "paraiso",
+    "hibisco", "flor", "lei", "collar", "barco pirata", "tesoro", "x marks the spot",
+
+    "beach", "coast", "tropical", "sand", "palm", "palm tree", "island", "coconut",
+    "shell", "seashell", "seagull", "summer", "heat", "sun", "waves", "sea",
+    "ocean", "swim", "swimsuit", "umbrella", "sun hat", "vacation", "resort",
+    "tiki", "hula hula", "surf", "surfboard", "wet sand", "crab", "starfish",
+    "octopus", "clear water", "turquoise", "paradise", "hibiscus", "flower",
+    "lei", "pirate ship", "treasure",
+
+    "praia", "costa", "tropical", "areia", "palma", "palmeira", "ilha", "coco",
+    "concha", "gaivota", "verao", "calor", "sol", "ondas", "mar", "oceano",
+    "nadar", "fato de banho", "guarda sol", "chapeu", "ferias", "resort",
+    "tiki", "hula hula", "surf", "prancha", "areia molhada", "caranguejo",
+    "estrela do mar", "polvo", "agua clara", "turquesa", "paraiso", "hibisco",
+    "flor", "colar", "navio pirata", "tesouro",
+
+    "пляж", "берег", "тропики", "песок", "пальма", "остров", "кокос", "ракушка",
+    "чайка", "лето", "жара", "солнце", "волны", "море", "океан", "плавать",
+    "купальник", "зонт", "шляпа", "отпуск", "курорт", "тики", "серфинг",
+    "доска", "мокрый песок", "краб", "морская звезда", "осьминог", "чистая вода",
+    "бирюзовый", "рай", "гибискус", "цветок", "пиратский корабль", "сокровище",
+
+    "海滩", "海岸", "热带", "沙子", "棕榈树", "岛", "椰子", "贝壳", "海鸥",
+    "夏天", "热", "太阳", "海浪", "海", "海洋", "游泳", "泳衣", "伞", "帽子",
+    "度假", "度假村", "提基", "草裙舞", "冲浪", "冲浪板", "湿沙", "螃蟹",
+    "海星", "章鱼", "清水", "绿松石", "天堂", "芙蓉花", "花", "花环", "海盗船", "宝藏",
+
+    "شاطئ", "ساحل", "استوائي", "رمال", "نخيل", "شجرة نخيل", "جزيرة", "جوز الهند",
+    "صدفة", "نورس", "صيف", "حرارة", "شمس", "أمواج", "بحر", "محيط", "سباحة",
+    "ملابس سباحة", "مظلة", "قبعة", "عطلة", "منتجع", "تيكي", "رقصة هولا", "تزلج",
+    "لوحة", "رمل مبلل", "سلطعون", "نجم البحر", "أخطبوط", "ماء صاف", "فيروزي", "جنة",
+    "زهرة", "قلادة", "سفينة قراصنة", "كنز"
+  ],
+  "theme_mountain": [
+    "montana", "monte", "pico", "cima", "cumbre", "roca", "piedra", "pendiente", "ladera",
+    "alto", "elevado", "riscos", "acantilado", "macizo", "serrania", "colina", "rocoso",
+    "pedregoso", "altitud", "desnivel", "escalar", "trepar", "risco rocoso", "terreno rocoso",
+    "montana alta", "cumbre alta", "pico rocoso", "acantilado rocoso", "zona montanosa",
+    "terreno elevado", "ladera rocosa", "cuesta arriba", "zona de riscos", "relieve alto",
+
+    "mountain", "peak", "summit", "cliff", "rock", "rocky", "slope", "ascent", "highland",
+    "ridge", "crag", "boulder", "steep", "elevation", "mount", "rocky terrain", "climb",
+    "high altitude", "mesa", "butte", "rocky slope", "steep cliff", "mountain peak",
+    "high ground", "craggy", "steep rise", "mount top", "rocky mount", "mountainous area",
+    "elevated terrain", "rocky hillside", "uphill", "risky zone", "high relief",
+
+    "montanha", "monte", "pico", "cume", "rocha", "pedra", "encosta", "ladeira", "alto",
+    "elevado", "risco", "penhasco", "macico", "serra", "colina", "rochoso", "pedregoso",
+    "altitude", "desnivel", "escalada", "risco rochoso", "terreno rochoso", "montanha alta",
+    "cume alto", "pico rochoso", "penhasco alto", "area montanhosa", "terreno elevado",
+    "encosta rochosa", "subida", "zona de riscos", "relevo alto",
+
+    "гора", "пик", "вершина", "скала", "камень", "склон", "подъем", "возвышенность",
+    "хребет", "утес", "валун", "крутой", "высота", "скалистый", "горный", "восхождение",
+    "перевал", "массив", "каменистый", "высокогорье", "скальный", "крутой склон",
+    "горная вершина", "скалистый хребет", "возвышенная местность", "каменистый склон",
+    "горный пик", "высота горы", "скалистая поверхность", "гористая местность",
+    "возвышенный рельеф", "скалистый холм", "подъем вверх", "зона скал", "высокий рельеф",
+
+    "山", "山峰", "山顶", "悬崖", "岩石", "石头", "斜坡", "攀登", "高地", "山脊",
+    "陡峭", "海拔", "山脉", "岩石地形", "登山", "高峰", "险峻", "崎岖", "巨石", "山岭",
+    "山地", "岩壁", "陡坡", "高山", "岩石山", "山顶岩石", "山脊线", "高海拔", "岩石地貌",
+    "登山地形", "山区", "高地地形", "陡峭山坡", "上坡", "岩石区", "高地形",
+
+    "جبل", "قمة", "صخرة", "منحدر", "مرتفعات", "حافة", "صخري", "ارتفاع", "تسلق",
+    "منحدر حاد", "كتلة صخرية", "جبل شاهق", "صخر", "مرتفع", "وعرة", "صخرية", "حافة جبل",
+    "ارتفاع عالي", "جبل صخري", "منحدر جبلي", "قمة عالية", "صخرة كبيرة", "جبل مرتفع",
+    "تضاريس صخرية", "مرتفع جبلي", "حافة صخرية", "تسلق الجبال", "جبل شاهق الارتفاع",
+    "منطقة جبلية", "تضاريس مرتفعة", "منحدر صخري", "صعود", "منطقة صخرية", "تضاريس عالية"
+  ],
+  "theme_fall": [
+    "otono", "caida", "hojas", "rojo", "naranja", "amarillo", "cosecha", "calabaza",
+    "espantapajaros", "viento", "fresco", "arce", "follaje", "caida de hojas",
+    "anaranjado", "dorado", "rustico", "noviembre", "octubre", "seco", "marchito",
+    "brisa", "crepusculo", "atardecer", "hojas caidas", "temporada de otono",
+    "clima fresco", "hojas secas", "color otonal", "paisaje otonal", "hojas naranjas",
+    "hojas rojas", "hojas amarillas", "follaje rojo", "follaje naranja", "viento otonal",
+    "aire fresco", "tema otonal", "estilo otonal", "hojas cayendo", "ambiente otonal",
+
+    "autumn", "fall", "leaves", "orange", "red", "yellow", "harvest", "pumpkin",
+    "scarecrow", "wind", "crisp", "cool", "maple", "foliage", "falling leaves",
+    "golden", "rustic", "season", "october", "november", "decay", "withered", "breeze",
+    "twilight", "sunset", "fallen leaves", "autumn season", "cool weather", "dry leaves",
+    "autumn colors", "autumn landscape", "orange leaves", "red leaves", "yellow leaves",
+    "red foliage", "orange foliage", "autumn wind", "crisp air", "autumn theme",
+    "autumn style", "leaves falling", "autumn atmosphere",
+
+    "outono", "queda", "folhas", "vermelho", "laranja", "amarelo", "colheita", "abobora",
+    "espantalho", "vento", "fresco", "arce", "folhagem", "folhas caindo", "dourado",
+    "rustico", "estacao", "outubro", "novembro", "murcho", "brisa", "crepusculo",
+    "entardecer", "folhas caidas", "temporada de outono", "clima fresco", "folhas secas",
+    "cores de outono", "paisagem de outono", "folhas laranjas", "folhas vermelhas",
+    "folhas amarelas", "folhagem vermelha", "folhagem laranja", "vento de outono",
+    "ar fresco", "tema de outono", "estilo de outono", "folhas caindo", "atmosfera de outono",
+
+    "осень", "листопад", "листья", "оранжевый", "красный", "желтый", "урожай", "тыква",
+    "пугало", "ветер", "прохладный", "клен", "листва", "падающие листья", "золотой",
+    "деревенский", "сезон", "октябрь", "ноябрь", "увядший", "бриз", "закат",
+    "опавшие листья", "осенний сезон", "прохладная погода", "сухие листья",
+    "осенние цвета", "осенний пейзаж", "оранжевые листья", "красные листья",
+    "желтые листья", "красная листва", "оранжевая листва", "осенний ветер",
+    "прохладный воздух", "осенняя тема", "осенний стиль", "листья падают", "осенняя атмосфера",
+
+    "秋天", "秋季", "落叶", "橙色", "红色", "黄色", "收获", "南瓜", "稻草人", "风",
+    "凉爽", "枫树", "树叶", "金黄色", "乡村", "季节", "十月", "十一月", "枯萎", "微风",
+    "黄昏", "日落", "秋意", "秋景", "落叶季节", "凉爽天气", "枯叶", "秋色", "秋景",
+    "橙色树叶", "红色树叶", "黄色树叶", "红色树叶丛", "橙色树叶丛", "秋风", "凉爽空气",
+    "秋季主题", "秋季风格", "树叶飘落", "秋季氛围", "秋天气候", "秋天景色",
+
+    "خريف", "سقوط", "أوراق", "برتقالي", "أحمر", "أصفر", "حصاد", "يقطين", "فزاعة",
+    "رياح", "بارد", "قيقب", "أوراق الشجر", "أوراق متساقطة", "ذهبي", "ريفي", "موسم",
+    "أكتوبر", "نوفمبر", "ذابل", "نسيم", "غروب", "شفق", "أوراق ساقطة", "موسم الخريف",
+    "طقس بارد", "أوراق جافة", "ألوان الخريف", "منظر خريفي", "أوراق برتقالية",
+    "أوراق حمراء", "أوراق صفراء", "أوراق حمراء", "أوراق برتقالية", "رياح الخريف",
+    "هواء بارد", "موضوع الخريف", "نمط الخريف", "أوراق تتساقط", "جو خريفي", "مناخ الخريف"
+  ],
+  "theme_ground": [
+    "tierra", "suelo", "campo", "llano", "plano", "hierba", "cesped", "camino", "sendero",
+    "basico", "normal", "estandar", "planicie", "pradera", "terreno", "exterior", "dia",
+    "luz", "superficie", "calle", "carretera", "prado", "campo abierto", "nivel 1",
+    "clasico", "por defecto", "verde", "pasto", "llanura", "terreno llano", "camino de tierra",
+    "sendero de hierba", "nivel basico", "estilo normal", "mundo exterior", "dia soleado",
+    "luz del dia", "superficie terrestre", "camino rural", "sendero rural", "pradera abierta",
+    "campo verde", "pasto verde", "llano verde", "terreno basico", "estilo clasico",
+    "nivel por defecto", "mundo abierto", "camino abierto", "zona llana", "area verde",
+    "camino principal", "ruta principal", "terreno exterior", "luz natural", "dia claro",
+
+    "ground", "overworld", "flat", "grass", "dirt", "path", "basic", "normal", "standard",
+    "plains", "meadow", "field", "terrain", "earth", "soil", "outdoor", "day", "daylight",
+    "surface", "road", "walkway", "prairie", "open field", "level 1", "classic", "default",
+    "green", "lawn", "flat ground", "grassy path", "dirt path", "basic level", "normal style",
+    "standard level", "outdoor area", "sunny day", "daylight", "earth surface", "rural road",
+    "rural path", "open prairie", "green field", "green grass", "flat plain", "basic terrain",
+    "classic style", "default level", "open world", "open path", "flat zone", "green area",
+    "main road", "main route", "outdoor terrain", "natural light", "clear day",
+
+    "terra", "chao", "campo", "plano", "grama", "relva", "caminho", "trilho", "basico",
+    "normal", "padrao", "planicie", "pradaria", "terreno", "exterior", "dia", "luz",
+    "superficie", "estrada", "rua", "prado", "campo aberto", "nivel 1", "classico",
+    "padrao", "verde", "gramado", "planicie", "terreno plano", "caminho de terra",
+    "trilho de grama", "nivel basico", "estilo normal", "nivel padrao", "area externa",
+    "dia ensolarado", "luz do dia", "superficie terrestre", "estrada rural", "trilho rural",
+    "pradaria aberta", "campo verde", "grama verde", "planicie verde", "terreno basico",
+    "estilo classico", "nivel padrao", "mundo aberto", "caminho aberto", "zona plana",
+    "area verde", "estrada principal", "rota principal", "terreno externo", "luz natural", "dia claro",
+
+    "земля", "поверхность", "ровный", "трава", "грунт", "путь", "базовый", "обычный",
+    "стандартный", "равнина", "луг", "поле", "местность", "почва", "улица", "день", "свет",
+    "поверхность", "дорога", "тропинка", "прерия", "открытое поле", "уровень 1", "классика",
+    "по умолчанию", "зеленый", "газон", "ровная земля", "травяной путь", "грунтовая дорога",
+    "базовый уровень", "обычный стиль", "стандартный уровень", "открытая зона", "солнечный день",
+    "дневной свет", "земная поверхность", "сельская дорога", "сельская тропинка",
+    "открытая прерия", "зеленое поле", "зеленая трава", "ровная равнина", "базовая местность",
+    "классический стиль", "уровень по умолчанию", "открытый мир", "открытая тропа",
+    "плоская зона", "зеленая зона", "главная дорога", "основной маршрут", "внешняя местность",
+    "естественный свет", "ясный день",
+
+    "地面", "地上世界", "平坦", "草地", "泥土", "道路", "基本", "普通", "标准", "平原",
+    "草地", "田野", "地形", "地球", "土壤", "户外", "白天", "日光", "表面", "道路",
+    "小径", "草原", "开阔地", "第一关", "经典", "默认", "绿色", "草坪", "平坦地面",
+    "草地路径", "泥土路", "基本关卡", "普通风格", "标准关卡", "户外区域", "晴天",
+    "日光", "地表", "乡村道路", "乡村小径", "开阔草原", "绿色田野", "绿色草地",
+    "平坦平原", "基本地形", "经典风格", "默认关卡", "开放世界", "开放路径", "平坦区域",
+    "绿色区域", "主路", "主路线", "户外地形", "自然光", "晴朗白天",
+
+    "أرض", "عالم فوق الأرض", "مسطح", "عشب", "تراب", "طريق", "أساسي", "عادي", "قياسي",
+    "سهل", "مرج", "حقل", "تضاريس", "تربة", "خارج", "نهار", "ضوء", "سطح", "طريق", "ممر",
+    "براري", "حقل مفتوح", "المستوى 1", "كلاسيكي", "افتراضي", "أخضر", "عشب", "أرض مسطحة",
+    "مسار عشبي", "طريق ترابي", "مستوى أساسي", "نمط عادي", "مستوى قياسي", "منطقة خارجية",
+    "يوم مشمس", "ضوء النهار", "سطح الأرض", "طريق ريفي", "ممر ريفي", "براري مفتوحة",
+    "حقل أخضر", "عشب أخضر", "سهل مسطح", "تضاريس أساسية", "نمط كلاسيكي", "مستوى افتراضي",
+    "عالم مفتوح", "مسار مفتوح", "منطقة مسطحة", "منطقة خضراء", "طريق رئيسي", "مسار رئيسي",
+    "تضاريس خارجية", "ضوء طبيعي", "يوم صاف"
+  ],
+
+  "nightmode_on": [
+    "noche", "oscuro", "nocturno", "nocturna", "negro", "sombra", "oscuridad", "anochecer", "medianoche",
+    "crepusculo", "penumbra", "tenebroso", "luz de luna", "lunaluz", "estrellas", "estrellado",
+    "modo noche", "tema noche", "nivel nocturno", "fondo negro", "poca luz", "baja luminosidad",
+    "cielo nocturno", "noche oscura", "ocaso", "modo oscuro", "visual nocturno", "apagado",
+    "sombrio", "sin luz", "a oscuras", "noche cerrada", "noche profunda", "noche total",
+    "luz tenue", "ambientacion nocturna", "fondo oscuro", "cielo estrellado", "hora nocturna",
+
+    "night", "dark", "nocturnal", "black", "shadow", "darkness", "midnight", "evening",
+    "dusk", "twilight", "gloom", "gloomy", "dim", "dimmed", "low light", "moonlight",
+    "moonlit", "starry", "starlight", "night mode", "dark theme", "night theme", "dark level",
+    "night level", "obscure", "murky", "shadowy", "nightfall", "after dark", "pitch black",
+    "dark background", "low brightness", "nocturnal theme", "dark visual", "black sky",
+    "starry night", "night time", "late night", "dim light", "dark overlay", "night vision",
+
+    "noite", "escuro", "noturno", "preto", "sombra", "escuridao", "anoitecer", "meia noite",
+    "crepusculo", "penumbra", "tenebroso", "luz da lua", "estrelado", "estrelas", "modo noite",
+    "tema noite", "nivel noturno", "fundo preto", "pouca luz", "baixa luminosidade", "ceu noturno",
+    "noite escura", "ocaso", "modo escuro", "visual noturno", "apagado", "sombrio", "sem luz",
+    "a escuro", "noite fechada", "noite funda", "baixa luz", "escuro total", "luz tenue",
+    "ambientacao noturna", "fundo escuro", "ceu estrelado", "hora noturna",
+
+    "ночь", "темный", "ночной", "черный", "тень", "темнота", "полночь", "вечер",
+    "сумерки", "мрак", "мрачный", "тусклый", "лунный свет", "звездный", "звездное небо",
+    "ночной режим", "темная тема", "ночная тема", "темный уровень", "ночной уровень",
+    "темный фон", "низкая яркость", "ночной визуал", "черное небо", "звездная ночь",
+    "закат", "поздний вечер", "без света", "затемненный", "сумрачный", "ночное время",
+    "глубокая ночь", "темнота полная", "свет выключен", "тусклый свет", "ночная атмосфера",
+
+    "夜", "黑暗", "夜晚", "黑色", "阴影", "黑暗模式", "夜间", "午夜", "黄昏", "暮色",
+    "月光", "星光", "星空", "暗色", "低光", "夜景", "夜间模式", "黑暗主题", "夜晚关卡",
+    "黑色背景", "暗光", "黑夜", "深夜", "夜幕", "暗黑", "暗调", "无光", "昏暗", "夜色",
+    "夜间视觉", "晚上", "黑夜模式", "暗环境", "低亮度", "星星月亮", "夜晚天空", "关灯",
+    "暗色主题", "夜间氛围", "暗光环境", "夜晚光线", "星空夜晚",
+
+    "ليل", "مظلم", "ليلي", "أسود", "ظل", "ظلام", "منتصف الليل", "مساء", "غسق",
+    "ضباب", "ضوء القمر", "ضوء النجوم", "السماء المظلمة", "وضع الليل", "الوضع المظلم",
+    "سمة الليل", "مستوى ليلي", "خلفية سوداء", "إضاءة منخفضة", "ليل مظلم", "ليل حالك",
+    "سماء ليلية", "نجوم", "قمر", "غامض", "معتّم", "بدون ضوء", "منخفض السطوع", "ليلي",
+    "ظلام دامس", "وقت الليل", "مساء مظلم", "ضوء خافت", "ليل كامل", "إطفاء الأنوار",
+    "سمة مظلمة", "جو ليلي", "ظلام الليل", "إضاءة خافتة"
+  ],
+
+  "density_many": [
+    "mucho", "mucha", "muchos", "muchas", "bastante", "bastantes",
+    "lleno", "llena", "llenos", "llenas",
+    "repleto", "repleta", "repletos", "repletas",
+    "monton", "montones", "tonelada", "toneladas",
+    "abundante", "abundantes", "cantidad", "cantidades",
+    "saturado", "saturada", "cargado", "cargada",
+    "atestado", "atestada", "colmado", "colmada",
+    "rebosante", "profusion", "multitud", "multitudes",
+    "infinidad", "masa", "masas", "acumulado", "acumulada",
+    "aglomerado", "conglomerado", "denso", "densa",
+    "espeso", "espesa", "copioso", "copiosa",
+    "numeroso", "numerosa", "vasto", "vasta",
+    "extenso", "extensa", "innumerable", "incontable",
+    "pleno", "plena", "colmado", "colmada",
+    "abarrotado", "abarrotada", "atiborrado", "atiborrada",
+    "hastiado", "hasta el tope", "a reventar",
+    "gran cantidad", "enorme cantidad", "infinito",
+
+    "many", "much", "lots", "lot", "plenty",
+    "full", "filled", "loaded", "packed", "crammed",
+    "abundant", "abundance", "numerous", "multitude",
+    "tons", "ton", "tonne", "heap", "heaps",
+    "pile", "piles", "mass", "masses", "load", "loads",
+    "bunch", "bunches", "slew", "oodles", "scads",
+    "copious", "ample", "dense", "thick",
+    "crowded", "saturated", "stuffed", "brimming",
+    "overflowing", "profuse", "prolific", "extensive",
+    "vast", "countless", "innumerable", "myriad",
+    "infinite", "substantial", "considerable", "significant",
+    "hefty", "generous", "liberal", "chock full",
+    "jam packed", "bursting", "teeming", "swarming",
+    "galore", "plentiful", "rich", "richly",
+
+    "muito", "muita", "muitos", "muitas",
+    "cheio", "cheia", "cheios", "cheias",
+    "repleto", "repleta", "repletos", "repletas",
+    "montao", "montoes", "tonelada", "toneladas",
+    "abundante", "abundantes", "quantidade", "quantidades",
+    "saturado", "saturada", "carregado", "carregada",
+    "lotado", "lotada", "atulhado", "atulhada",
+    "transbordante", "profusao", "multidao", "multidoes",
+    "infinidade", "massa", "massas", "acumulado",
+    "aglomerado", "denso", "densa", "espesso", "espessa",
+    "copioso", "copiosa", "numeroso", "numerosa",
+    "vasto", "vasta", "extenso", "extensa",
+    "inumeravel", "incontavel", "pleno", "plena",
+    "abarrotado", "abarrotada", "atiborrado", "atiborrada",
+    "repleto de", "cheio de", "a abarrotar",
+    "grande quantidade", "enorme quantidade", "infinito",
+
+    "много", "множество", "множеств", "полный", "полная",
+    "полное", "полные", "наполненный", "наполненная",
+    "обильный", "обильная", "изобильный", "изобилие",
+    "куча", "кучи", "тонна", "тонны", "масса", "массы",
+    "полно", "полон", "загруженный", "загруженная",
+    "переполненный", "насыщенный", "плотный", "плотная",
+    "густой", "густая", "обильно", "в изобилии",
+    "предостаточно", "уйма", "пропасть", "тьма",
+    "несчетный", "бесчисленный", "многочисленный",
+    "набитый", "набитая", "перенасыщенный", "сплошной",
+    "сплошная", "кишащий", "кишащая", "полнехонький",
+    "полным полно", "хоть отбавляй", "немерено",
+    "огромное количество", "бескрайний", "необъятный",
+
+    "多", "很多", "许多", "好多", "满", "充满", "满满",
+    "大量", "大批", "众多", "丰富", "丰盛", "充足",
+    "充分", "密集", "稠密", "堆积", "堆满", "满载",
+    "装满", "无数", "不计其数", "海量", "大批量",
+    "充沛", "丰沛", "满满当当", "多得很", "多多了",
+    "大批大批", "成群", "成堆", "成批", "成吨",
+    "满满的", "多多的", "超多", "巨多", "贼多",
+    "多到爆", "多到不行", "多如牛毛", "数不胜数",
+    "不胜枚举", "比比皆是", "随处可见", "铺天盖地",
+    "漫山遍野", "琳琅满目", "丰富多彩", "应有尽有",
+
+    "كثير", "كثيرة", "كثيرون", "كثيرات", "كثير جدا",
+    "مليء", "مليئة", "مملوء", "مملوءة", "وفير", "وفيرة",
+    "عديد", "عديدة", "كمية", "كميات", "طن", "اطنان",
+    "كومة", "كوم", "كتلة", "كتل", "حشد", "حشود",
+    "غزير", "غزيرة", "وافر", "وافرة", "مزدحم", "مزدحمة",
+    "محشو", "محشوة", "مشحون", "مشحونة", "كثيف", "كثيفة",
+    "لا يحصى", "لا تحصى", "عدد كبير", "اعداد كبيرة",
+    "وفرة", "فائض", "بحر", "بحور", "جبال", "جبل",
+    "غزير جدا", "مليء جدا", "مكتظ", "مكتظة", "مفعم",
+    "مفعم بالحياة", "عمره", "عمرها", "بوفرة", "بغزارة",
+    "بكثرة", "بشكل كبير", "بكميات كبيرة", "بأعداد ضخمة"
+  ],
+  "density_few": [
+    "poco", "poca", "pocos", "pocas",
+    "escaso", "escasa", "escasos", "escasas",
+    "apenas", "solo algunos", "solo algunas",
+    "poquito", "poquita", "poquitos", "poquitas",
+    "limitado", "limitada", "limitados", "limitadas",
+    "reducido", "reducida", "reducidos", "reducidas",
+    "minimo", "minima", "minimos", "minimas",
+    "insignificante", "insignificantes", "escasez",
+    "ralo", "rala", "disperso", "dispersa",
+    "esporadico", "esporadica", "aislado", "aislada",
+    "escueto", "escueta", "parco", "parca",
+    "menguado", "menguada", "exiguo", "exigua",
+    "breve", "corto", "corta", "casi nada",
+    "casi ninguno", "poquisimo", "poquisima",
+    "practicamente nada", "apenas nada", "muy poco",
+    "muy poca", "muy pocos", "muy pocas",
+    "escasisimo", "escasisima", "insuficiente",
+    "deficiente", "falto", "falto de", "sin apenas",
+
+    "few", "little", "fewer", "less",
+    "scarce", "scarcity", "sparse", "sparsely",
+    "limited", "reduced", "minimal", "minimise",
+    "scant", "scanty", "meager", "meagre",
+    "slight", "slightly", "negligible", "rare",
+    "rarely", "isolated", "isolate", "sporadic",
+    "occasional", "occasionally", "scattered",
+    "thin", "thinly", "light", "lightly",
+    "modest", "modestly", "small", "smaller",
+    "tiny", "minuscule", "paltry", "puny",
+    "skimpy", "skimp", "deficient", "deficit",
+    "insufficient", "lacking", "lack", "wanting",
+    "want", "short", "shortage", "barely",
+    "hardly", "scarcely", "just a few", "only a few",
+    "not many", "not much", "a handful", "a couple",
+    "couple of", "one or two", "a bit", "a little bit",
+    "minimal amount", "bare minimum", "next to nothing",
+    "hardly any", "scarcely any", "virtually none",
+
+    "pouco", "pouca", "poucos", "poucas",
+    "escasso", "escassa", "escassos", "escassas",
+    "apenas", "so alguns", "so algumas",
+    "pouquinho", "pouquinha", "pouquinhos", "pouquinhas",
+    "limitado", "limitada", "limitados", "limitadas",
+    "reduzido", "reduzida", "reduzidos", "reduzidas",
+    "minimo", "minima", "minimos", "minimas",
+    "insignificante", "insignificantes", "escassez",
+    "ralo", "rala", "disperso", "dispersa",
+    "esporadico", "esporadica", "isolado", "isolada",
+    "escueto", "escueta", "parco", "parca",
+    "menguado", "menguada", "exiguo", "exigua",
+    "breve", "curto", "curta", "quase nada",
+    "quase nenhum", "pouquissimo", "pouquissima",
+    "praticamente nada", "apenas nada", "muito pouco",
+    "muita pouca", "muito poucos", "muito poucas",
+    "escassissimo", "insuficiente", "deficiente",
+    "falto", "falto de", "sem apenas",
+
+    "мало", "немного", "меньшинство", "редкий", "редкая",
+    "редкое", "редкие", "скудный", "скудная",
+    "ограниченный", "ограниченная", "небольшой",
+    "небольшая", "минимальный", "минимальная",
+    "незначительный", "дефицит", "дефицитный",
+    "разрозненный", "единичный", "единичная",
+    "изолированный", "спорадический", "случайный",
+    "случайная", "рассеянный", "тонкий", "тонкая",
+    "легкий", "легкая", "скромный", "скромная",
+    "малый", "малая", "крошечный", "крошечная",
+    "ничтожный", "скудно", "едва", "еле",
+    "чуть-чуть", "почти нет", "всего несколько",
+    "лишь несколько", "почти ничего", "едва ли",
+    "едва-едва", "маловато", "негусто", "кот наплакал",
+    "раз два и обчелся", "единицы", "по пальцам",
+    "пересчитать", "минимум", "наименьший",
+
+    "少", "很少", "不多", "较少", "稀少", "稀缺",
+    "有限", "少量", "轻微", "微薄", "零星", "零散",
+    "稀疏", "疏落", "寥寥", "寥寥无几", "少许",
+    "些许", "一点点", "一丁点", "几乎没有", "几乎不",
+    "仅有的", "仅存", "稀缺的", "缺乏的", "微小的",
+    "微小的数量", "少量的", "小量", "稀少的",
+    "稀有的", "偶然的", "偶尔的", "分散的", "分散",
+    "孤单的", "单独的", "短暂的", "短暂的", "轻微的",
+    "轻度", "极少", "极少量", "微量", "微量级",
+    "少得可怜", "少之又少", "屈指可数", "凤毛麟角",
+    "寥寥可数", "所剩无几", "所余无几", "微乎其微",
+    "九牛一毛", "沧海一粟", "杯水车薪", "微不足道",
+
+    "قليل", "قليلة", "قليلون", "قليلات", "نادر", "نادرة",
+    "محدود", "محدودة", "ضئيل", "ضئيلة", "شحيح", "شحيحة",
+    "معدود", "معدودة", "متناثر", "متناثرة", "متفرق",
+    "متفرقة", "منعزل", "معزولة", "عارض", "عارضة",
+    "طفيف", "طفيفة", "خفيف", "خفيفة", "بسيط", "بسيطة",
+    "صغير", "صغيرة", "ضئيل جدا", "يكاد لا يكون",
+    "بالكاد", "نادرا ما", "فقط بعض", "فقط قليلة",
+    "لا يوجد الكثير", "حفنة", "قبضة", "واحد او اثنين",
+    "بضع", "بضعة", "قليل جدا", "نادر جدا", "محدود جدا",
+    "شحيح جدا", "محدود للغاية", "ضئيل للغاية",
+    "بالكاد يوجد", "شبه معدوم", "شبه منعدم", "شبه نادر",
+    "على استحياء", "بشكل محدود", "بكمية قليلة",
+    "بأعداد قليلة", "عدد قليل", "كمية ضئيلة"
+  ],
+
+  "enemy_goomba": [
+    "goomba", "gomba", "goombas", "gombas", "gumba", "gumbas", "champinon enemigo", "hongo enemigo",
+    "enemigo basico", "enemigo marron", "goomba comun", "goomba normal", "goombas normales",
+
+    "goomba", "goombas", "mushroom enemy", "brown enemy", "basic enemy", "common goomba",
+    "standard goomba", "foot soldier", "grunt", "minion",
+
+    "goomba", "gomba", "goombas", "gombas", "cogumelo inimigo", "inimigo marrom",
+    "inimigo basico", "goomba comum", "goomba normal", "soldado raso",
+
+    "гумба", "гумбы", "гриб враг", "коричневый враг", "базовый враг", "обычная гумба",
+    "стандартная гумба", "пехотинец", "миньон", "солдат",
+
+    "板栗仔", "蘑菇敌人", "棕色敌人", "基本敌人", "普通板栗", "标准板栗",
+    "小兵", "喽啰", "杂兵", "栗子", "小蘑菇",
+
+    "غومبا", "غومباس", "عدو فطر", "عدو بني", "عدو أساسي", "غومبا شائع",
+    "غومبا عادي", "جندي مشاة", "تابع", "مينيون", "جندي بسيط"
+  ],
+  "enemy_koopa": [
+    "koopa", "koopas", "tortuga", "tortugas", "turtle", "turtles", "koopa troopa",
+    "koopa verde", "tortuga verde", "tortugas verdes", "green koopa", "enemigo caparazon", "caparazon enemigo",
+
+    "koopa", "koopas", "turtle", "turtles", "koopa troopa", "green koopa", "shell enemy",
+    "turtle enemy", "armored enemy", "shell trooper", "troopa", "common koopa",
+
+    "koopa", "koopas", "tartaruga", "tartarugas", "turtle", "koopa troopa", "koopa verde",
+    "tartaruga verde", "inimigo casco", "casco inimigo", "troopa", "koopa comum",
+
+    "купа", "купы", "черепаха", "черепахи", "turtle", "купа трупа", "зеленая купа",
+    "черепаха зеленая", "враг панцирь", "панцирный враг", "трупа", "обычная купа",
+
+    "库巴", "库巴龟", "乌龟", "龟", "turtle", "库巴兵", "绿色库巴", "绿龟",
+    "壳敌人", "龟壳敌人", "装甲敌人", "库巴小兵", "普通库巴",
+
+    "كوبا", "كوبات", "سلحفاة", "سلاحف", "turtle", "كوبا تروبا", "كوبا أخضر",
+    "سلحفاة خضراء", "عدو صدفة", "صدفة عدو", "تروبا", "كوبا شائع"
+  ],
+  "enemy_koopa_red": [
+    "koopa rojo", "koopa roja", "koopas rojos", "koopas rojas", "koopa red", "red koopa",
+    "tortuga roja", "tortugas rojas", "red turtle", "koopa que regresa", "koopa inteligente",
+    "koopa astuto", "tortuga bordes", "koopa platforma",
+
+    "koopa red", "red koopa", "red koopas", "red turtle", "red turtles", "smart koopa",
+    "clever koopa", "edge koopa", "platform koopa", "returning koopa", "red shell enemy",
+
+    "koopa vermelho", "koopa vermelha", "koopas vermelhos", "koopas vermelhas", "koopa red",
+    "tartaruga vermelha", "tartarugas vermelhas", "koopa esperto", "koopa inteligente",
+    "koopa bordas", "koopa plataforma",
+
+    "красная купа", "красные купы", "красная черепаха", "красные черепахи", "red koopa",
+    "умная купа", "хитрая купа", "краевая купа", "платформенная купа", "возвращающаяся купа",
+
+    "红色库巴", "红库巴", "红龟", "红色乌龟", "red koopa", "智能库巴", "聪明库巴",
+    "边缘库巴", "平台库巴", "返回库巴", "红壳敌人",
+
+    "كوبا أحمر", "كوبا حمراء", "كوبات حمراء", "كوبات حمر", "koopa red", "سلحفاة حمراء",
+    "سلاحف حمراء", "كوبا ذكي", "كوبا حافة", "كوبا منصة", "كوبا عائد", "صدفة حمراء"
+  ],
+  "enemy_spiny": [
+    "spiny", "spinys", "espina", "espinas", "erizo", "erizos", "enemigo púas",
+    "enemigo espinas", "enemigo de espinas", "púas enemigo", "spiny rojo", "spiny con caparazon",
+
+    "spiny", "spinys", "spine", "spines", "hedgehog", "hedgehogs", "spiked enemy",
+    "prickly enemy", "red spiny", "shell spiny", "armored spiny", "spiky trooper",
+
+    "spiny", "spinys", "espinho", "espinhos", "ourico", "ouricos", "inimigo espinhos",
+    "inimigo pontudo", "spiny vermelho", "spiny casco", "spiny blindado",
+
+    "спайни", "спайни", "шип", "шипы", "еж", "ежи", "шипованный враг",
+    "колючий враг", "красный спайни", "спайни панцирь", "бронированный спайни",
+
+    "刺球", "刺球怪", "尖刺", "刺", "刺猬", "带刺敌人", "尖刺敌人",
+    "红色刺球", "壳刺球", "装甲刺球", "尖刺兵",
+
+    "سبيني", "سبينيز", "شوكة", "شوك", "قنفذ", "قنافذ", "عدو شائك",
+    "عدو شوكي", "سبيني أحمر", "سبيني صدفة", "سبيني مدرع", "جندي شائك"
+  ],
+  "enemy_buzzybeetle": [
+    "buzzy", "buzzybeetle", "buzzy beetle", "buzzy beetles", "escarabajo", "escarabajos",
+    "beetle", "beetles", "enemigo caparazon negro", "caparazon negro", "buzzy negro",
+
+    "buzzy", "buzzybeetle", "buzzy beetle", "buzzy beetles", "beetle", "beetles",
+    "black shell enemy", "black shell", "dark beetle", "armored beetle", "shell crawler",
+
+    "buzzy", "buzzybeetle", "buzzy beetle", "buzzy beetles", "besouro", "besouros",
+    "inimigo casco preto", "casco preto", "buzzy preto", "besouro blindado",
+
+    "бази", "базибитл", "бази битл", "бази битлы", "жук", "жуки",
+    "черный панцирь враг", "черный панцирь", "темный жук", "бронированный жук",
+
+    "邦邦", "邦邦甲虫", "甲虫", "黑色壳敌人", "黑壳", "暗黑甲虫", "装甲甲虫",
+    "壳爬行者", "硬壳虫", "黑甲虫",
+
+    "بازي", "بازي بيتل", "بازي بيتلز", "خنفساء", "خنافس", "عدو صدفة سوداء",
+    "صدفة سوداء", "خنفساء مظلمة", "خنفساء مدرعة", "زاحف الصدفة"
+  ],
+  "enemy_drybones": [
+    "drybones", "dry bones", "dryboneses", "huesos", "esqueleto", "esqueletos",
+    "koopa hueso", "koopa esqueleto", "huesos secos", "esqueleto koopa",
+    "enemigo huesos", "huesudo", "dry bone", "bones koopa",
+
+    "drybones", "dry bones", "dry boneses", "bones", "skeleton", "skeletons",
+    "koopa bones", "skeletal koopa", "dry bone", "bone koopa", "bony enemy",
+    "undead koopa", "skeletal trooper",
+
+    "drybones", "dry bones", "dryboneses", "ossos", "esqueleto", "esqueletos",
+    "koopa ossos", "koopa esqueleto", "ossos secos", "esqueleto koopa",
+    "inimigo ossos", "ossudo", "dry bone", "bones koopa",
+
+    "драйбоунс", "драй боунс", "драйбоунсы", "кости", "скелет", "скелеты",
+    "купа кости", "скелетная купа", "сухие кости", "костяная купа",
+    "костяной враг", "нежить купа", "скелетная трупа",
+
+    "枯骨", "枯骨龟", "骨头", "骷髅", "骨架", "骨库巴", "骷髅库巴",
+    "干骨头", "骨敌人", "骨感敌人", "不死库巴", "骷髅兵",
+
+    "دراي بونز", "دراي بونز", "دراي بونزس", "عظام", "هيكل عظمي", "هياكل عظمية",
+    "كوبا عظام", "كوبا هيكلي", "عظام جافة", "كوبا عظمي", "عدو عظمي",
+    "كوبا غير ميت", "جندي هيكلي"
+  ],
+  "enemy_lakitu": [
+    "lakitu", "lakitus", "nube enemiga", "nubes enemigas", "cloud enemy", "cloud enemies",
+    "enemigo nube", "lakitu spinys", "lakitu lanza", "nube con espinas", "pescador nube",
+
+    "lakitu", "lakitus", "cloud enemy", "cloud enemies", "enemy cloud", "lakitu spiny",
+    "spiny thrower", "cloud fisherman", "fishing lakitu", "spiny cloud", "lakitu rider",
+
+    "lakitu", "lakitus", "nuvem inimiga", "nuvens inimigas", "cloud enemy", "inimigo nuvem",
+    "lakitu spinys", "lakitu arremessa", "nuvem com espinhos", "pescador nuvem",
+
+    "лакиту", "лакиту", "облако враг", "облака враги", "cloud enemy", "враг облако",
+    "лакиту спайни", "метатель спайни", "облачный рыбак", "рыбак лакиту",
+
+    "拉奇图", "拉奇", "云敌人", "云朵敌人", "cloud enemy", "敌人云",
+    "拉奇刺球", "刺球投掷者", "云钓鱼者", "钓鱼拉奇", "刺球云",
+
+    "لاكويتو", "لاكويتوس", "سحابة عدو", "سحب أعداء", "cloud enemy", "عدو سحابة",
+    "لاكويتو سبيني", "رامي سبيني", "صياد سحابة", "صياد لاكويتو", "سحابة سبيني"
+  ],
+  "enemy_boo": [
+    "boo", "boos", "fantasma", "fantasmas", "ghost", "ghosts", "fantasma timido",
+    "fantasma que se esconde", "boo blanco", "fantasma redondo", "enemigo fantasma",
+    "boo que mira", "boo timido", "fantasma miedoso",
+
+    "boo", "boos", "ghost", "ghosts", "shy ghost", "hiding ghost", "white boo",
+    "round ghost", "ghost enemy", "peeking boo", "shy boo", "timid ghost",
+    "floating ghost", "specter", "apparition",
+
+    "boo", "boos", "fantasma", "fantasmas", "ghost", "ghosts", "fantasma timido",
+    "fantasma que se esconde", "boo branco", "fantasma redondo", "inimigo fantasma",
+    "boo que olha", "boo timido", "fantasma medroso",
+
+    "бу", "бу", "призрак", "призраки", "ghost", "ghosts", "застенчивый призрак",
+    "прячущийся призрак", "белый бу", "круглый призрак", "враг призрак",
+    "подглядывающий бу", "застенчивый бу", "боязливый призрак",
+
+    "害羞幽灵", "幽灵", "鬼魂", "boo", "boos", "ghost", "ghosts", "害羞的幽灵",
+    "躲藏的幽灵", "白色幽灵", "圆形幽灵", "幽灵敌人", "偷看的幽灵", "胆小的幽灵",
+
+    "بو", "بوس", "شبح", "أشباح", "ghost", "ghosts", "شبح خجول", "شبح يختبئ",
+    "بو أبيض", "شبح دائري", "عدو شبح", "بو يطل", "بو خجول", "شبح خائف",
+    "شبح عائم", "طيف", "شبح ظاهر"
+  ],
+  "enemy_blooper": [
+    "blooper", "bloopers", "calamar", "calamares", "squid", "squids", "enemigo calamar",
+    "calamar marino", "blooper acuatico", "calamar blanco", "enemigo tinta",
+
+    "blooper", "bloopers", "squid", "squids", "squid enemy", "marine squid",
+    "aquatic blooper", "white squid", "ink enemy", "underwater squid", "blooper swimmer",
+
+    "blooper", "bloopers", "lula", "lulas", "squid", "squids", "inimigo lula",
+    "lula marinha", "blooper aquatico", "lula branca", "inimigo tinta",
+
+    "блупер", "блуперы", "кальмар", "кальмары", "squid", "squids", "враг кальмар",
+    "морской кальмар", "водный блупер", "белый кальмар", "враг чернила",
+
+    "鱿鱼", "鱿鱿", "乌贼", "鱿鱼敌人", "squid", "squids", "海洋鱿鱼",
+    "水中鱿鱿", "白色鱿鱼", "墨水敌人", "水下鱿鱼", "游泳鱿鱿",
+
+    "بلوبر", "بلوبرز", "حبار", "حبارات", "squid", "squids", "عدو حبار",
+    "حبار بحري", "بلوبر مائي", "حبار أبيض", "عدو حبر", "حبار تحت الماء",
+    "بلوبر سباح"
+  ],
+  "enemy_bobomb": [
+    "bobomb", "bob omb", "bob-omb", "bobombs", "bomba", "bombas", "bomb", "bombs",
+    "bomba caminante", "bomba negra", "bomba con mecha", "enemigo explosivo",
+    "bomba que explota", "bobomb rojo", "bomba roja",
+
+    "bobomb", "bob omb", "bob-omb", "bobombs", "bomb", "bombs", "walking bomb",
+    "black bomb", "fuse bomb", "explosive enemy", "detonating bomb", "red bobomb",
+    "red bomb", "lit bomb", "ticking bomb",
+
+    "bobomb", "bob omb", "bob-omb", "bobombs", "bomba", "bombas", "bomb", "bombs",
+    "bomba ambulante", "bomba preta", "bomba com pavio", "inimigo explosivo",
+    "bomba que explode", "bobomb vermelho", "bomba vermelha",
+
+    "бобомб", "боб омб", "боб-омб", "бобомбы", "бомба", "бомбы", "bomb", "bombs",
+    "ходячая бомба", "черная бомба", "бомба с фитилем", "взрывной враг",
+    "детонирующая бомба", "красный бобомб", "красная бомба",
+
+    "炸弹兵", "炸弹", "bobomb", "bob omb", "bomb", "bombs", "行走炸弹",
+    "黑色炸弹", "引信炸弹", "爆炸敌人", "引爆炸弹", "红色炸弹兵", "红色炸弹",
+    "点燃炸弹", "滴答炸弹",
+
+    "بوبومب", "بوب ومب", "بوب-ومب", "بوبومبز", "قنبلة", "قنابل", "bomb", "bombs",
+    "قنبلة ماشية", "قنبلة سوداء", "قنبلة بفتيل", "عدو متفجر", "قنبلة متفجرة",
+    "بوبومب أحمر", "قنبلة حمراء", "قنبلة مشتعلة", "قنبلة تدق"
+  ],
+  "enemy_charginchuck": [
+    "charginchuck", "chargin chuck", "chargin-chuck", "toro", "toros", "bull", "bulls",
+    "chuck", "chucks", "enemigo carga", "toro con casco", "chuck cargador",
+    "enemigo embestida", "chuck futbol", "chuck lanzador", "futbol americano",
+
+    "charginchuck", "chargin chuck", "chargin-chuck", "bull", "bulls", "chuck", "chucks",
+    "charging enemy", "helmeted bull", "charging chuck", "ramming enemy", "football chuck",
+    "throwing chuck", "sumo chuck", "linebacker chuck",
+
+    "charginchuck", "chargin chuck", "chargin-chuck", "touro", "touros", "bull", "bulls",
+    "chuck", "chucks", "inimigo carga", "touro com capacete", "chuck carregador",
+    "inimigo investida", "chuck futebol", "chuck arremessador",
+
+    "чарджинчак", "чарджин чак", "чарджин-чак", "бык", "быки", "bull", "bulls",
+    "чак", "чаки", "атакующий враг", "бык в шлеме", "атакующий чак",
+    "враг таран", "футбольный чак", "метающий чак",
+
+    "冲撞查克", "冲撞查克", "公牛", "牛", "bull", "bulls", "查克", "chucks",
+    "冲锋敌人", "头盔公牛", "冲撞查克", "猛撞敌人", "足球查克", "投掷查克",
+    "相扑查克", "线卫查克",
+
+    "تشارجين تشاك", "تشارجين تشاك", "تشارجين-تشاك", "ثور", "ثيران", "bull", "bulls",
+    "تشاك", "تشاكس", "عدو شحن", "ثور بخوذة", "تشاك شاحن", "عدو اندفاع",
+    "تشاك كرة قدم", "تشاك رامي", "تشاك سومو"
+  ],
+  "enemy_cheepcheep": [
+    "cheep cheep", "cheepcheep", "cheep-cheep", "cheep cheeps", "pez", "peces", "fish", "fishes",
+    "enemigo pez", "pez rojo", "cheep rojo", "pez acuatico", "enemigo acuatico pez", "pescado", "peces", "percados",
+
+    "cheep cheep", "cheepcheep", "cheep-cheep", "cheep cheeps", "fish", "fishes",
+    "fish enemy", "red cheep", "red fish", "aquatic fish", "water fish enemy",
+    "swimming enemy", "cheep swimmer",
+
+    "cheep cheep", "cheepcheep", "cheep-cheep", "cheep cheeps", "peixe", "peixes", "fish", "fishes",
+    "inimigo peixe", "peixe vermelho", "cheep vermelho", "peixe aquatico", "inimigo aquatico peixe",
+
+    "чип чип", "чипчип", "чип-чип", "чип чипс", "рыба", "рыбы", "fish", "fishes",
+    "враг рыба", "красный чип", "красная рыба", "водная рыба", "водный враг рыба",
+
+    "跳跳鱼", "跳跳鱼们", "鱼", "鱼们", "fish", "fishes", "鱼类敌人", "红色跳跳鱼",
+    "红鱼", "水生鱼", "水中鱼敌人", "游泳敌人", "跳跳鱼游泳者",
+
+    "تشيب تشيب", "تشيب تشيب", "تشيب-تشيب", "تشيب تشيبس", "سمك", "أسماك", "fish", "fishes",
+    "عدو سمك", "تشيب أحمر", "سمك أحمر", "سمك مائي", "عدو مائي سمك", "عدو سباح",
+    "تشيب سباح"
+  ],
+  "enemy_fishbone": [
+    "fishbone", "fish bone", "fish-bone", "fishbones", "pez hueso", "peces hueso", "pez de hueso",
+    "fish bone enemy", "esqueleto pez", "pez muerto", "huesos acuaticos", "pez esqueleto", "peces de hueso",
+
+    "fishbone", "fish bone", "fish-bone", "fishbones", "fish bone enemy", "skeletal fish",
+    "dead fish enemy", "aquatic bones", "skeletal fish enemy", "bony fish", "undead fish",
+
+    "fishbone", "fish bone", "fish-bone", "fishbones", "peixe osso", "peixes osso",
+    "inimigo peixe osso", "esqueleto peixe", "peixe morto", "ossos aquaticos", "peixe esqueleto",
+
+    "фишбоун", "фиш боун", "фиш-боун", "фишбоунс", "рыба кость", "рыбы кости",
+    "враг рыба кость", "скелетная рыба", "мертвая рыба", "водные кости", "скелетная рыба враг",
+
+    "骨鱼", "鱼骨", "fishbone", "fish bone", "fishbones", "鱼骨敌人", "骷髅鱼",
+    "死鱼敌人", "水生骨头", "骷髅鱼敌人", "骨感鱼", "不死鱼",
+
+    "فيش بون", "فيش بون", "فيش-بون", "فيش بونز", "سمك عظم", "أسماك عظم",
+    "عدو سمك عظم", "سمك هيكلي", "سمك ميت", "عظام مائية", "عدو سمك هيكلي",
+    "سمك عظمي", "سمك غير ميت"
+  ],
+  "enemy_floruga": [
+    "floruga", "florugas", "oruga flor", "orugas flor", "flower caterpillar", "flower caterpillars",
+    "oruga con flor", "enemigo oruga", "floruga verde", "caterpillar flor", "oruga floral", "gusano", "gusanos",
+
+    "floruga", "florugas", "flower caterpillar", "flower caterpillars", "floral caterpillar",
+    "caterpillar enemy", "flower worm", "green floruga", "floral worm", "plant caterpillar",
+
+    "floruga", "florugas", "lagarta flor", "lagartas flor", "flower caterpillar", "flower caterpillars",
+    "lagarta com flor", "inimigo lagarta", "floruga verde", "lagarta flor", "lagarta floral",
+
+    "флоруга", "флоруги", "цветочная гусеница", "цветочные гусеницы", "flower caterpillar",
+    "flower caterpillars", "гусеница с цветком", "враг гусеница", "зеленая флоруга",
+    "цветочный червь", "растительная гусеница",
+
+    "花毛虫", "花毛虫们", "flower caterpillar", "flower caterpillars", "花卉毛虫",
+    "毛虫敌人", "花虫", "绿色花毛虫", "花卉蠕虫", "植物毛虫",
+
+    "فلوروجا", "فلوروجاس", "يرقة زهرة", "يرقات زهرة", "flower caterpillar", "flower caterpillars",
+    "يرقة مع زهرة", "عدو يرقة", "فلوروجا خضراء", "يرقة زهرية", "يرقة نباتية"
+  ],
+  "enemy_galoomba": [
+    "galoomba", "galoombas", "goomba gordo", "goombas gordos", "goomba redondo",
+    "galoomba rojo", "goomba hinchado", "galoomba inflado",
+
+    "galoomba", "galoombas", "fat goomba", "fat goombas", "round goomba", "red galoomba",
+    "puffy goomba", "balloon enemy", "inflated galoomba", "bulbous goomba",
+
+    "galoomba", "galoombas", "goomba gordo", "goombas gordos", "goomba redondo",
+    "galoomba vermelho", "goomba inchado", "inimigo balao", "galoomba inflado",
+
+    "галумба", "галумбы", "толстая гумба", "толстые гумбы", "круглая гумба", "красная галумба",
+    "пухлая гумба", "враг шар", "надутая галумба", "пузатая гумба",
+
+    "胖板栗", "胖板栗们", "galoomba", "galoombas", "圆板栗", "红胖板栗",
+    "膨胀板栗", "气球敌人", "充气胖板栗", "圆胖板栗",
+
+    "جالومبا", "جالومباس", "غومبا سمين", "غومباس سمنة", "غومبا دائري", "جالومبا أحمر",
+    "غومبا منتفخ", "عدو بالون", "جالومبا منفوخ", "غومبا منتفخ"
+  ],
+  "enemy_goombrat": [
+    "goombrat", "goombrats", "gombrat", "gombrats", "goomba rata", "goombas rata",
+    "rat goomba", "goomba orejas", "enemigo orejas", "goombrat marron",
+
+    "goombrat", "goombrats", "gombrat", "gombrats", "rat goomba", "rat goombas",
+    "eared goomba", "goomba ears", "ear enemy", "brown goombrat", "rodent goomba",
+
+    "goombrat", "goombrats", "gombrat", "gombrats", "goomba rato", "goombas rato",
+    "rat goomba", "goomba orelhas", "inimigo orelhas", "goombrat marrom",
+
+    "гумбрат", "гумбраты", "гомбрат", "гомбраты", "крысиная гумба", "крысиные гумбы",
+    "rat goomba", "гумба уши", "враг уши", "коричневый гумбрат", "грызун гумба",
+
+    "栗鼠", "栗鼠们", "goombrat", "goombrats", "rat goomba", "rat goombas",
+    "耳板栗", "板栗耳朵", "耳朵敌人", "棕色栗鼠", "啮齿板栗",
+
+    "غومبرات", "غومبراتس", "جومبرات", "جومبراتس", "غومبا فأر", "غومباس فأر",
+    "rat goomba", "غومبا آذان", "عدو آذان", "غومبرات بني", "قارض غومبا"
+  ],
+  "enemy_bonybeetle": [
+    "bonybeetle", "bony beetle", "bony-beetle", "bonybeetles", "escarabajo hueso",
+    "escarabajos hueso", "bony beetle enemy", "beetle esqueleto", "escarabajo muerto",
+    "huesos escarabajo", "beetle huesudo",
+
+    "bonybeetle", "bony beetle", "bony-beetle", "bonybeetles", "bony beetle enemy",
+    "skeletal beetle", "dead beetle", "bones beetle", "bony bug", "undead beetle",
+    "armored bones", "skeletal bug",
+
+    "bonybeetle", "bony beetle", "bony-beetle", "bonybeetles", "besouro osso",
+    "besouros osso", "inimigo besouro osso", "besouro esqueleto", "besouro morto",
+    "ossos besouro", "besouro ossudo",
+
+    "бонибитл", "бони битл", "бони-битл", "бонибитлы", "жук кость", "жуки кости",
+    "враг жук кость", "скелетный жук", "мертвый жук", "кости жук", "костяной жук",
+    "нежить жук", "бронированные кости", "скелетный жучок",
+
+    "骨甲虫", "骨甲虫", "bonybeetle", "bony beetle", "bonybeetles", "鱼骨敌人",
+    "骷髅甲虫", "死甲虫", "骨头甲虫", "骨感虫", "不死甲虫", "装甲骨头", "骷髅虫",
+
+    "بوني بيتل", "بوني بيتل", "بوني-بيتل", "بوني بيتلز", "خنفساء عظم", "خنافس عظم",
+    "عدو خنفساء عظم", "خنفساء هيكلية", "خنفساء ميتة", "عظام خنفساء", "خنفساء عظمية",
+    "خنفساء غير ميتة", "عظام مدرعة", "حشرة هيكلية"
+  ],
+  "enemy_monty": [
+    "monty mole", "monty", "montymole", "topo", "topos", "mole", "moles",
+    "enemigo topo", "monty que sale", "topo tierra", "enemigo subterraneo topo",
+
+    "monty mole", "monty", "montymole", "mole", "moles", "mole enemy", "popping mole",
+    "dirt mole", "underground mole enemy", "burrowing enemy", "monty digger",
+
+    "monty mole", "monty", "montymole", "toupeira", "toupeiras", "mole", "moles",
+    "inimigo toupeira", "monty que sai", "toupeira terra", "inimigo subterraneo toupeira",
+
+    "монти крот", "монти", "монтикрот", "крот", "кроты", "mole", "moles",
+    "враг крот", "выскакивающий крот", "земляной крот", "подземный враг крот",
+
+    "蒙地鼠", "蒙地", "蒙地鼠", "地鼠", "地鼠们", "mole", "moles", "地鼠敌人",
+    "弹出地鼠", "泥土地鼠", "地下地鼠敌人", "挖掘敌人", "蒙地挖掘者",
+
+    "مونتي مول", "مونتي", "مونتي مول", "خلد", "خلدان", "mole", "moles",
+    "عدو خلد", "خلد يظهر", "خلد تراب", "عدو تحت الأرض خلد", "عدو حفر", "مونتي حفار"
+  ],
+  "enemy_ninji": [
+    "ninji", "ninjis", "ninja enemigo", "ninjas enemigos", "ninja enemy", "ninja enemies",
+    "enemigo ninja", "ninji negro", "ninja saltarin", "enemigo agilidad", "ninja", "ninjas",
+
+    "ninji", "ninjis", "ninja enemy", "ninja enemies", "enemy ninja", "black ninji",
+    "jumping ninja", "agile enemy", "stealth enemy", "shadow ninja", "ninji hopper",
+
+    "ninji", "ninjis", "ninja inimigo", "ninjas inimigos", "ninja enemy", "ninja enemies",
+    "inimigo ninja", "ninji preto", "ninja saltitante", "inimigo agilidade",
+
+    "ниндзи", "ниндзи", "ниндзя враг", "ниндзя враги", "ninja enemy", "ninja enemies",
+    "враг ниндзя", "черный ниндзи", "прыгающий ниндзя", "ловкий враг", "враг скрытности",
+
+    "忍者", "忍者们", "ninja enemy", "ninja enemies", "敌人忍者", "黑色忍者",
+    "跳跃忍者", "敏捷敌人", "潜行敌人", "影子忍者", "忍者跳跃者",
+
+    "نينجي", "نينجيز", "نينجا عدو", "نينجا أعداء", "ninja enemy", "ninja enemies",
+    "عدو نينجا", "نينجي أسود", "نينجا قافز", "عدو رشيق", "عدو تسلل", "نينجا ظل",
+    "نينجي قافز"
+  ],
+  "enemy_rocky": [
+    "rocky", "rockys", "piedra enemiga", "piedras enemigas", "rock enemy", "rock enemies",
+    "enemigo piedra", "rocky gris", "piedra rodante", "enemigo roca",
+
+    "rocky", "rockys", "rock enemy", "rock enemies", "stone enemy", "stone enemies",
+    "gray rocky", "rolling rock", "boulder enemy", "rock trooper", "stone trooper",
+
+    "rocky", "rockys", "pedra inimiga", "pedras inimigas", "rock enemy", "rock enemies",
+    "inimigo pedra", "rocky cinza", "pedra rolante", "inimigo rocha",
+
+    "роки", "роки", "камень враг", "камни враги", "rock enemy", "rock enemies",
+    "враг камень", "серый роки", "катящийся камень", "враг валун", "каменная трупа",
+
+    "岩石", "岩石们", "rock enemy", "rock enemies", "石头敌人", "石头敌人们",
+    "敌人石头", "灰色岩石", "滚动岩石", "巨石敌人", "岩石兵", "石头兵",
+
+    "روكي", "روكيز", "صخرة عدو", "صخور أعداء", "rock enemy", "rock enemies",
+    "عدو صخرة", "روكي رمادي", "صخرة متدحرجة", "عدو صخرة كبيرة", "جندي صخرة",
+    "جندي حجر"
+  ],
+  "enemy_spike": [
+    "spike", "spikes", "spike enemy", "spike enemies",
+    "spike rodante", "enemigo espinas rodante",
+
+    "spike", "spikes", "spike enemy", "spike enemies", "spiked enemy", "spiky enemy",
+    "rolling spike", "spike ball", "rolling spiky enemy", "prickly trooper",
+
+    "spike", "spikes", "espinhos inimigo", "espinhos inimigos", "spike enemy", "spike enemies",
+    "inimigo espinhos", "spike rolante", "bola espinhos", "inimigo espinhas rolante",
+
+    "спайк", "спайки", "шип враг", "шипы враги", "spike enemy", "spike enemies",
+    "враг шипы", "катящийся спайк", "шар шипы", "катящийся шипованный враг",
+
+    "尖刺", "尖刺们", "spike enemy", "spike enemies", "带刺敌人", "尖刺敌人",
+    "敌人尖刺", "滚动尖刺", "尖刺球", "滚动尖刺敌人", "尖刺兵",
+
+    "سبايك", "سبايكس", "شوك عدو", "أشواك أعداء", "spike enemy", "spike enemies",
+    "عدو شوك", "سبايك دوار", "كرة شوك", "عدو شائك دوار", "جندي شائك"
+  ],
+  "enemy_waddlewing": [
+    "waddlewing", "waddlewings", "waddle wing", "waddle wings", "alas enemigas",
+    "alas enemiga", "wing enemy", "wing enemies", "enemigo alas", "waddlewing volador",
+    "pajaro enemigo", "enemigo que vuela", "ardilla", "ardillas", "ardilla voladora", "ardillas voladoras",
+
+    "waddlewing", "waddlewings", "waddle wing", "waddle wings", "wing enemy", "wing enemies",
+    "feathered enemy", "flying waddlewing", "bird enemy", "flying enemy", "winged trooper",
+
+    "waddlewing", "waddlewings", "waddle wing", "waddle wings", "asas inimigas",
+    "asa inimiga", "wing enemy", "wing enemies", "inimigo asas", "waddlewing voador",
+    "passaro inimigo", "inimigo que voa",
+
+    "ваддлвинг", "ваддлвинги", "ваддл винг", "ваддл винги", "крылья враг", "крылья враги",
+    "wing enemy", "wing enemies", "пернатый враг", "летающий ваддлвинг", "враг птица",
+    "летающий враг", "крылатая трупа",
+
+    "摇摆翼", "摇摆翼们", "waddle wing", "waddle wings", "翅膀敌人", "翅膀敌人们",
+    "wing enemy", "wing enemies", "羽毛敌人", "飞行摇摆翼", "鸟类敌人", "飞行敌人", "翼兵",
+
+    "وادل وينج", "وادل وينجز", "وادل وينج", "وادل وينجز", "أجنحة عدو", "أجنحة أعداء",
+    "wing enemy", "wing enemies", "عدو مريش", "وادل وينج طائر", "عدو طائر",
+    "عدو طائر", "جندي مجنح"
+  ],
+  "enemy_mechakoopa": [
+    "mechakoopa", "mechakoopas", "mecha koopa", "mecha koopas", "robot koopa", "robot koopas",
+    "koopa robot", "koopas robot", "enemigo robot", "mechakoopa metalico",
+    "koopa mecanico", "enemigo mecanico", "mekakoopa", "mekakoopas",
+
+    "mechakoopa", "mechakoopas", "mecha koopa", "mecha koopas", "robot koopa", "robot koopas",
+    "koopa robot", "koopas robot", "robot enemy", "metallic mechakoopa", "mechanical koopa",
+    "mechanical enemy", "android koopa",
+
+    "mechakoopa", "mechakoopas", "mecha koopa", "mecha koopas", "robot koopa", "robot koopas",
+    "koopa robot", "koopas robot", "inimigo robot", "mechakoopa metalico", "koopa mecanico",
+    "inimigo mecanico",
+
+    "мехакупа", "мехакупы", "меха купа", "меха купы", "робот купа", "робот купы",
+    "купа робот", "купы робот", "враг робот", "металлический мехакупа", "механическая купа",
+    "механический враг", "андроид купа",
+
+    "机械库巴", "机械库巴们", "mecha koopa", "mecha koopas", "robot koopa", "robot koopas",
+    "库巴机器人", "库巴机器人", "机器人敌人", "金属机械库巴", "机械库巴", "机械敌人", "安卓库巴",
+
+    "ميكانيكوبا", "ميكانيكوباس", "ميكا كوبا", "ميكا كوباس", "روبوت كوبا", "روبوت كوباس",
+    "كوبا روبوت", "كوبات روبوت", "عدو روبوت", "ميكانيكوبا معدني", "كوبا ميكانيكي",
+    "عدو ميكانيكي", "كوبا اندرويد"
+  ],
+  "enemy_pokey": [
+    "pokey", "pokeys", "cactus enemigo", "cactus enemigos", "cactus enemy", "cactus enemies",
+    "enemigo cactus", "pokey verde", "cactus segmentado", "cactus",
+
+    "pokey", "pokeys", "cactus enemy", "cactus enemies", "spiky cactus", "green pokey",
+    "segmented cactus", "cactus spiky enemy", "desert pokey", "prickly pokey",
+
+    "pokey", "pokeys", "cacto inimigo", "cactos inimigos", "cactus enemy", "cactus enemies",
+    "inimigo cacto", "pokey verde", "cacto segmentado", "inimigo espinhos cacto",
+
+    "поуки", "поуки", "кактус враг", "кактусы враги", "cactus enemy", "cactus enemies",
+    "враг кактус", "зеленый поуки", "сегментированный кактус", "шипованный кактус враг",
+
+    "刺球仙人掌", "刺球仙人掌们", "cactus enemy", "cactus enemies", "带刺仙人掌", "绿色刺球",
+    "分段仙人掌", "仙人掌尖刺敌人", "沙漠刺球", "多刺刺球",
+
+    "بوكي", "بوكيز", "صبار عدو", "صبار أعداء", "cactus enemy", "cactus enemies",
+    "عدو صبار", "بوكي أخضر", "صبار مجزأ", "عدو صبار شائك", "بوكي صحراوي", "بوكي شائك"
+  ],
+  "enemy_grrrol": [
+    "grrrol", "grrrols", "bola rodante", "bolas rodantes", "rolling ball", "rolling balls",
+    "bola pinchos rodante", "enemigo rodante", "grrrol espinas", "bola que rueda",
+
+    "grrrol", "grrrols", "rolling ball", "rolling balls", "spiked rolling ball",
+    "rolling enemy", "spiky grrrol", "rolling spiky ball", "rotating enemy",
+
+    "grrrol", "grrrols", "bola rolante", "bolas rolantes", "rolling ball", "rolling balls",
+    "bola espinhos rolante", "inimigo rolante", "grrrol espinhos", "bola que rola",
+
+    "гррол", "грролы", "катящийся шар", "катящиеся шары", "rolling ball", "rolling balls",
+    "шипованный катящийся шар", "катящийся враг", "шипованный гррол", "катящийся шипованный шар",
+
+    "滚球", "滚球们", "rolling ball", "rolling balls", "带刺滚球", "滚动敌人",
+    "尖刺滚球", "滚动尖刺球", "旋转敌人",
+
+    "جرول", "جرولز", "كرة متدحرجة", "كرات متدحرجة", "rolling ball", "rolling balls",
+    "كرة شائكة متدحرجة", "عدو متدحرج", "جرول شائك", "كرة شائكة متدحرجة", "عدو دوار"
+  ],
+  "enemy_cooligan": [
+    "cooligan", "cooligans", "pinguino enemigo", "pinguinos enemigos", "penguin enemy", "penguin enemies",
+    "enemigo pinguino", "cooligan hielo", "pinguino deslizante", "enemigo nieve pinguino",
+
+    "cooligan", "cooligans", "penguin enemy", "penguin enemies", "sliding penguin",
+    "ice cooligan", "slippery enemy", "snow penguin enemy", "arctic cooligan",
+
+    "cooligan", "cooligans", "pinguim inimigo", "pinguins inimigos", "penguin enemy", "penguin enemies",
+    "inimigo pinguim", "cooligan gelo", "pinguim deslizante", "inimigo neve pinguim",
+
+    "кулиган", "кулиганы", "пингвин враг", "пингвины враги", "penguin enemy", "penguin enemies",
+    "враг пингвин", "ледяной кулиган", "скользящий пингвин", "снежный враг пингвин",
+
+    "酷企鹅", "酷企鹅们", "penguin enemy", "penguin enemies", "滑动企鹅", "寒冰酷企鹅",
+    "滑溜敌人", "雪地企鹅敌人", "北极酷企鹅",
+
+    "كوليجان", "كوليجانز", "بطريق عدو", "بطاريق أعداء", "penguin enemy", "penguin enemies",
+    "عدو بطريق", "كوليجان جليد", "بطريق منزلق", "عدو ثلج بطريق", "كوليجان قطبي"
+  ],
+  "enemy_beachkoopa": [
+    "beachkoopa", "beach koopa", "beach-koopa", "beachkoopas", "koopa playa", "koopas playa",
+    "koopa sin caparazon", "koopa desprotegido", "beach turtle", "koopa vulnerable",
+
+    "beachkoopa", "beach koopa", "beach-koopa", "beachkoopas", "beach turtle", "beach turtles",
+    "shellless koopa", "unprotected koopa", "vulnerable koopa", "beach troopa",
+
+    "beachkoopa", "beach koopa", "beach-koopa", "beachkoopas", "koopa praia", "koopas praia",
+    "koopa sem casco", "koopa desprotegido", "beach turtle", "koopa vulneravel",
+
+    "бичкупа", "бич купа", "бич-купа", "бичкупы", "пляжная купа", "пляжные купы",
+    "купа без панциря", "незащищенная купа", "уязвимая купа", "пляжная трупа",
+
+    "海滩库巴", "海滩库巴", "beach-koopa", "海滩库巴们", "海滩龟", "海滩龟们",
+    "无壳库巴", "无保护库巴", "脆弱库巴", "海滩兵",
+
+    "بيتش كوبا", "بيتش كوبا", "بيتش-كوبا", "بيتش كوباس", "كوبا شاطئ", "كوبات شاطئ",
+    "كوبا بدون صدفة", "كوبا غير محمي", "كوبا ضعيف", "تروبا شاطئ"
+  ],
+
+  "enemy_bowser": [
+    "bowser", "bowsers", "rey koopa", "rey de los koopa",
+    "jefe final", "jefe", "boss", "boss final", "gran jefe", "dragon koopa", "drago koopa",
+    "koopa gigante", "bowser grande", "rey de las tortugas", "antagonista", "villano principal",
+
+    "bowser", "king koopa", "king of koopas", "final boss", "boss", "great boss", "dragon koopa",
+    "giant koopa", "big bowser", "king of turtles", "main villain", "primary antagonist",
+
+    "bowser", "rei koopa", "rei dos koopas", "chefe final", "chefe", "boss", "dragao koopa",
+    "koopa gigante", "bowser grande", "rei das tartarugas", "vilao principal", "antagonista",
+
+    "баузер", "король купы", "король куп", "финальный босс", "босс", "главный босс",
+    "дракон купа", "гигантский купа", "большой баузер", "король черепах", "главный злодей",
+
+    "库巴", "库巴王", "酷霸王", "最终头目", "头目", "老板", "库巴龙", "巨大库巴",
+    "大库巴", "乌龟王", "主要反派", "大魔王", "库巴大王",
+
+    "باوزر", "ملك الكوبا", "ملك الكوبات", "الزعيم النهائي", "زعيم", "بوس", "تنين الكوبا",
+    "كوبا عملاق", "باوزر الكبير", "ملك السلاحف", "الشرير الرئيسي", "الخصم الرئيسي"
+  ],
+  "enemy_firebro": [
+    "firebro", "fire bro", "fire-bro", "firebros", "hermano fuego", "hermanos fuego",
+    "koopa fuego", "lanza fuego", "enemigo fuego", "bro fuego", "fire brother",
+    "koopa llamas", "lanza bolas fuego",
+
+    "firebro", "fire bro", "fire-bro", "firebros", "fire brother", "fire brothers",
+    "fire koopa", "fire thrower", "fire enemy", "bro fire", "flame koopa",
+    "fireball thrower", "blazing bro",
+
+    "firebro", "fire bro", "fire-bro", "firebros", "irmao fogo", "irmaos fogo",
+    "koopa fogo", "lanca fogo", "inimigo fogo", "bro fogo", "fire brother",
+    "koopa chamas", "lanca bolas fogo",
+
+    "файербро", "файер бро", "файер-бро", "файерброс", "брат огонь", "братья огонь",
+    "купа огонь", "метатель огня", "враг огонь", "бро огонь", "файер брат",
+    "купа пламя", "метатель огненных шаров", "пылающий бро",
+
+    "火兄弟", "火之兄弟", "火焰兄弟", "firebro", "fire bro", "fire brothers",
+    "火焰库巴", "投火者", "火焰敌人", "火兵", "火焰兄", "火球投掷者", "炽热兄弟",
+
+    "فاير برو", "فاير برو", "فاير-برو", "فاير بروز", "اخ نار", "اخوان نار",
+    "كوبا نار", "رامي نار", "عدو نار", "برو نار", "فاير اخ", "كوبا لهب",
+    "رامي كرات نار", "برو مشتعل"
+  ],
+  "enemy_icebro": [
+    "icebro", "ice bro", "ice-bro", "icebros", "hermano hielo", "hermanos hielo",
+    "koopa hielo", "lanza hielo", "enemigo hielo", "bro hielo", "ice brother",
+    "koopa congelado", "lanza bolas hielo",
+
+    "icebro", "ice bro", "ice-bro", "icebros", "ice brother", "ice brothers",
+    "ice koopa", "ice thrower", "ice enemy", "bro ice", "frozen koopa",
+    "iceball thrower", "freezing bro", "chill bro",
+
+    "icebro", "ice bro", "ice-bro", "icebros", "irmao gelo", "irmaos gelo",
+    "koopa gelo", "lanca gelo", "inimigo gelo", "bro gelo", "ice brother",
+    "koopa congelado", "lanca bolas gelo",
+
+    "айсбро", "айс бро", "айс-бро", "айсброс", "брат лед", "братья лед",
+    "купа лед", "метатель льда", "враг лед", "бро лед", "айс брат",
+    "замерзшая купа", "метатель ледяных шаров", "замораживающий бро", "холодный бро",
+
+    "冰兄弟", "冰之兄弟", "寒冰兄弟", "icebro", "ice bro", "ice brothers",
+    "寒冰库巴", "投冰者", "寒冰敌人", "冰兵", "寒冰兄", "冰球投掷者", "冷冻兄弟", "寒冷兄弟",
+
+    "آيس برو", "آيس برو", "آيس-برو", "آيس بروز", "اخ جليد", "اخوان جليد",
+    "كوبا جليد", "رامي جليد", "عدو جليد", "برو جليد", "آيس اخ", "كوبا مجمد",
+    "رامي كرات جليد", "برو مجمد", "برو بارد"
+  ],
+  "enemy_hammerbro": [
+    "hammerbro", "hammer bro", "hammer-bro", "hammerbros", "martillo", "martillos",
+    "hammer", "hammers", "hermano martillo", "koopa martillo", "lanza martillos",
+    "enemigo martillo", "bro martillo", "hammer brother",
+
+    "hammerbro", "hammer bro", "hammer-bro", "hammerbros", "hammer", "hammers",
+    "hammer brother", "hammer koopa", "hammer thrower", "hammer enemy", "bro hammer",
+    "hammer trooper", "mallet brother",
+
+    "hammerbro", "hammer bro", "hammer-bro", "hammerbros", "martelo", "martelos",
+    "hammer", "hammers", "irmao martelo", "koopa martelo", "lanca martelos",
+    "inimigo martelo", "bro martelo", "hammer brother",
+
+    "хаммербро", "хаммер бро", "хаммер-бро", "хаммербро", "молот", "молоты",
+    "hammer", "hammers", "брат молот", "купа молот", "метатель молотов",
+    "враг молот", "бро молот", "хаммер брат",
+
+    "锤兄弟", "锤子兄弟", "锤", "hammers", "hammer", "hammerbro", "hammer bro",
+    "锤库巴", "投锤者", "锤子敌人", "锤兵", "锤兄", "大锤兄弟",
+
+    "هامر برو", "هامر برو", "هامر-برو", "هامر بروز", "مطرقة", "مطارق", "hammer", "hammers",
+    "اخ مطرقة", "كوبا مطرقة", "رامي مطارق", "عدو مطرقة", "برو مطرقة", "هامر اخ",
+    "جندي مطرقة"
+  ],
+  "enemy_boomerangbro": [
+    "boomerangbro", "boomerang bro", "boomerang-bro", "boomerangbros", "boomerang", "boomerangs",
+    "hermano boomerang", "koopa boomerang", "lanza boomerang", "enemigo boomerang",
+    "bro boomerang", "boomerang brother", "koopa que regresa",
+
+    "boomerangbro", "boomerang bro", "boomerang-bro", "boomerangbros", "boomerang", "boomerangs",
+    "boomerang brother", "boomerang koopa", "boomerang thrower", "boomerang enemy",
+    "bro boomerang", "returning koopa", "curved weapon bro",
+
+    "boomerangbro", "boomerang bro", "boomerang-bro", "boomerangbros", "boomerang", "boomerangs",
+    "irmao boomerang", "koopa boomerang", "lanca boomerang", "inimigo boomerang",
+    "bro boomerang", "boomerang brother", "koopa que retorna",
+
+    "бумерангбро", "бумеранг бро", "бумеранг-бро", "бумерангбро", "бумеранг", "бумеранги",
+    "бумеранг брат", "купа бумеранг", "метатель бумерангов", "враг бумеранг",
+    "бро бумеранг", "возвращающаяся купа", "брат с кривым оружием",
+
+    "回旋镖兄弟", "回旋镖兄弟", "回旋镖", "回旋镖们", "boomerang", "boomerangs",
+    "回旋镖库巴", "投回旋镖者", "回旋镖敌人", "回旋镖兵", "返回库巴", "曲线武器兄弟",
+
+    "بوميرانج برو", "بوميرانج برو", "بوميرانج-برو", "بوميرانج بروز", "بوميرانج", "بوميرانجات",
+    "اخ بوميرانج", "كوبا بوميرانج", "رامي بوميرانج", "عدو بوميرانج", "برو بوميرانج",
+    "كوبا عائد", "اخ سلاح منحني"
+  ],
+  "enemy_sledgebro": [
+    "sledgebro", "sledge bro", "sledge-bro", "sledgebros", "hermano grande", "hermanos grandes",
+    "martillo grande", "bro grande", "sledge brother", "hammer grande", "hammer grandes",
+    "koopa pesado", "lanza martillos grandes", "hermano pesado",
+
+    "sledgebro", "sledge bro", "sledge-bro", "sledgebros", "sledge brother", "sledge brothers",
+    "large hammer", "big enemy", "bro sledge", "heavy koopa",
+    "big hammer thrower", "sledgehammer bro", "giant bro",
+
+    "sledgebro", "sledge bro", "sledge-bro", "sledgebros", "irmao grande", "irmaos grandes",
+    "martelo grande", "inimigo grande", "bro grande", "sledge brother",
+    "koopa pesado", "lanca martelos grandes", "irmao pesado",
+
+    "следжбро", "следж бро", "следж-бро", "следжброс", "брат большой", "братья большие",
+    "большой молот", "большой враг", "бро следж", "тяжелая купа",
+    "метатель больших молотов", "следжхаммер бро", "гигантский бро",
+
+    "重锤兄弟", "大锤兄弟", "巨型兄弟", "sledgebro", "sledge bro", "sledge brothers",
+    "大锤子", "大敌人", "重锤兄", "重型库巴", "大锤投掷者", "重锤兄", "巨型兄",
+
+    "سليدج برو", "سليدج برو", "سليدج-برو", "سليدج بروز", "اخ كبير", "اخوان كبار",
+    "مطرقة كبيرة", "عدو كبير", "برو سليدج", "كوبا ثقيل",
+    "رامي مطارق كبيرة", "سليدجهامر برو", "برو عملاق"
+  ],
+  "enemy_boomboom": [
+    "boomboom", "boom boom", "boom-boom", "boombooms", "boom", "booms",
+    "enemigo giratorio", "enemigo castillo", "boomboom rosa", "enemigo que gira",
+    "enemigo girar", "enemigo que gira",
+
+    "boomboom", "boom boom", "boom-boom", "boombooms", "boom", "booms",
+    "spinning enemy", "castle enemy", "pink boomboom", "rotating enemy",
+    "spinning trooper", "castle boomboom", "twirling enemy",
+
+    "boomboom", "boom boom", "boom-boom", "boombooms", "boom", "booms",
+    "inimigo giratorio", "inimigo castelo", "boomboom rosa", "inimigo que gira",
+    "inimigo girar", "boomboom castelo",
+
+    "бумбум", "бум бум", "бум-бум", "бумбумы", "бум", "бумы",
+    "вращающийся враг", "враг замка", "розовый бумбум", "крутящийся враг",
+    "вращающаяся трупа", "бумбум замка", "закручивающийся враг",
+
+    "碰碰", "碰碰怪", "boom boom", "boomboom", "booms", "旋转敌人", "城堡敌人",
+    "粉色碰碰", "旋转的敌人", "旋转兵", "城堡碰碰", "盘旋敌人",
+
+    "بوم بوم", "بوم بوم", "بوم-بوم", "بوم بومز", "بوم", "بومز",
+    "عدو دوار", "عدو قلعة", "بوم بوم وردي", "عدو دوار", "جندي دوار",
+    "بوم بوم قلعة", "عدو ملتف"
+  ],
+  "enemy_bowserjr": [
+    "bowserjr", "bowser jr", "bowser-jr", "bowser junior", "bowserjunior", "bowser jr.",
+    "hijo bowser", "hijos de bowser", "pequeño bowser", "bowser pequeño", "jr koopa", "junior koopa",
+    "koopa junior", "principe koopa", "heredero bowser", "junior", "juniors",
+
+    "bowserjr", "bowser jr", "bowser-jr", "bowser junior", "bowserjunior", "bowser jr.",
+    "bowser's son", "little bowser", "small bowser", "jr koopa", "junior koopa",
+    "koopa junior", "prince koopa", "bowser heir", "young bowser",
+
+    "bowserjr", "bowser jr", "bowser-jr", "bowser junior", "bowserjunior", "bowser jr.",
+    "filho bowser", "pequeno bowser", "bowser pequeno", "jr koopa", "junior koopa",
+    "koopa junior", "principe koopa", "herdeiro bowser",
+
+    "баузермл", "баузер мл", "баузер-мл", "баузер младший", "баузермл", "баузер мл.",
+    "сын баузера", "маленький баузер", "баузер малый", "мл купа", "джуниор купа",
+    "купа джуниор", "принц купа", "наследник баузера", "молодой баузер",
+
+    "小库巴", "库巴二世", "库巴 Jr", "库巴 junior", "bowserjr", "bowser jr", "bowser junior",
+    "库巴之子", "小库巴王", "库巴小子", "JR库巴", "初级库巴", "库巴王子", "库巴继承人", "年轻库巴",
+
+    "باوزر جونيور", "باوزر جونيور", "باوزر-جونيور", "باوزر جونيور", "باوزرجونيور", "باوزر ج.",
+    "ابن باوزر", "باوزر الصغير", "باوزر صغير", "جونيور كوبا", "جونيور كوبا",
+    "كوبا جونيور", "أمير كوبا", "وريث باوزر", "باوزر الشاب"
+  ],
+  "enemy_magikoopa": [
+    "magikoopa", "magikoopas", "kamek", "kameks", "mago", "magos", "wizard", "wizards",
+    "koopa mago", "hechicero koopa", "mago varita", "koopa con varita",
+    "enemigo magico", "mago volador", "kamek volador",
+
+    "magikoopa", "magikoopas", "kamek", "kameks", "wizard", "wizards", "magic koopa",
+    "sorcerer koopa", "wand koopa", "magic enemy", "flying wizard", "kamek flyer",
+    "spell caster", "magic trooper",
+
+    "magikoopa", "magikoopas", "kamek", "kameks", "mago", "magos", "wizard", "wizards",
+    "koopa mago", "feiticeiro koopa", "mago varinha", "koopa com varinha",
+    "inimigo magico", "mago voador", "kamek voador",
+
+    "магиккупа", "магиккупы", "камек", "камеки", "волшебник", "волшебники",
+    "wizard", "wizards", "магическая купа", "колдун купа", "купа с жезлом",
+    "магический враг", "летающий волшебник", "летающий камек",
+
+    "魔法库巴", "魔法库巴龟", "卡美克", "魔法师", "巫师", "wizard", "wizards",
+    "魔法龟", "术士库巴", "魔杖库巴", "魔法敌人", "飞行法师", "飞行卡美克",
+    "施法者", "魔法兵",
+
+    "ماجيكوبا", "ماجيكوباس", "كاميك", "كاميكس", "ساحر", "سحرة", "wizard", "wizards",
+    "كوبا ساحر", "ساحر كوبا", "كوبا بعصا", "عدو سحري", "ساحر طائر", "كاميك طائر",
+    "رامي تعاويذ", "جندي سحري"
+  ],
+  "enemy_thwomp": [
+    "thwomp", "thwomps", "roca aplastante", "rocas aplastantes", "crushing rock", "crushing rocks",
+    "piedra que cae", "enemigo piedra", "thwomp gris", "roca enemiga", "bloque que cae",
+    "roca picuda", "rocas picudas", "enemigo de piedra",
+
+    "thwomp", "thwomps", "crushing rock", "crushing rocks", "falling stone", "stone enemy",
+    "gray thwomp", "rock enemy", "falling block", "smashing rock", "heavy block enemy",
+
+    "thwomp", "thwomps", "rocha esmagadora", "rochas esmagadoras", "crushing rock", "crushing rocks",
+    "pedra que cai", "inimigo pedra", "thwomp cinza", "rocha inimiga", "bloco que cai",
+
+    "твомп", "твомпы", "давящая скала", "давящие скалы", "crushing rock", "crushing rocks",
+    "падающий камень", "враг камень", "серый твомп", "каменный враг", "падающий блок",
+
+    "刺球", "刺球们", "压碎岩石", "压碎石头", "crushing rock", "crushing rocks",
+    "落石", "石头敌人", "灰色刺球", "岩石敌人", "落下方块", "重块敌人",
+
+    "ثومب", "ثومبس", "صخرة ساحقة", "صخور ساحقة", "crushing rock", "crushing rocks",
+    "حجر ساقط", "عدو حجر", "ثومب رمادي", "عدو صخرة", "كتلة ساقطة", "عدو كتلة ثقيلة"
+  ],
+  "enemy_podoboo": [
+    "podoboo", "podobooes", "bola de lava", "bolas de lava", "lava ball", "lava balls",
+    "fireball enemy", "fireball enemies", "lava saltarina", "enemigo lava", "bola fuego lava", "bolas de fuego",
+
+    "podoboo", "podobooes", "lava ball", "lava balls", "fireball enemy", "fireball enemies",
+    "bouncing lava", "lava enemy", "lava fireball", "jumping fireball", "molten ball",
+
+    "podoboo", "podobooes", "bola de lava", "bolas de lava", "lava ball", "lava balls",
+    "fireball enemy", "fireball enemies", "lava saltitante", "inimigo lava", "bola fogo lava",
+
+    "подобу", "подобу", "лавовый шар", "лавовые шары", "lava ball", "lava balls",
+    "враг огненный шар", "враги огненные шары", "прыгающая лава", "враг лава", "лавовый огненный шар",
+
+    "火球", "火球们", "熔岩球", "熔岩球们", "lava ball", "lava balls", "fireball enemy",
+    "fireball enemies", "弹跳熔岩", "熔岩敌人", "熔岩火球", "跳跃火球", "熔融球",
+
+    "بودوبو", "بودوبويس", "كرة حمم", "كرات حمم", "lava ball", "lava balls",
+    "عدو كرة نار", "أعداء كرات نار", "حمم قافزة", "عدو حمم", "كرة نار حمم",
+    "كرة نار قافزة", "كرة منصهرة"
+  ],
+  "enemy_banzai": [
+    "banzai bill", "banzaibill", "banzai-bill", "banzai bills", "bala gigante", "balas gigantes",
+    "giant bullet", "giant bullets", "bala grande", "enemigo bala grande", "banzai negro",
+
+    "banzai bill", "banzaibill", "banzai-bill", "banzai bills", "giant bullet", "giant bullets",
+    "large bullet", "big bullet enemy", "black banzai", "massive bullet", "huge projectile",
+
+    "banzai bill", "banzaibill", "banzai-bill", "banzai bills", "bala gigante", "balas gigantes",
+    "giant bullet", "giant bullets", "bala grande", "inimigo bala grande", "banzai preto",
+
+    "банзай билл", "банзайбилл", "банзай-билл", "банзай биллы", "гигантская пуля", "гигантские пули",
+    "giant bullet", "giant bullets", "большая пуля", "враг большая пуля", "черный банзай",
+
+    "巨型炮弹", "巨型炮弹", "banzai-bill", "banzai bills", "giant bullet", "giant bullets",
+    "大子弹", "大子弹敌人", "黑色巨型炮弹", "巨大子弹", "超大投射物",
+
+    "بانزاي بيل", "بانزايبيل", "بانزاي-بيل", "بانزاي بيلز", "رصاصة عملاقة", "رصاص عملاقة",
+    "giant bullet", "giant bullets", "رصاصة كبيرة", "عدو رصاصة كبيرة", "بانزاي أسود",
+    "رصاصة ضخمة", "مقذوف ضخم"
+  ],
+  "enemy_bulletbill": [
+    "bullet bill", "bulletbill", "bullet-bill", "bullet bills", "bala", "balas", "bullet", "bullets",
+    "enemigo bala", "bala negra", "bullet negro", "proyectil enemigo", "bala voladora",
+
+    "bullet bill", "bulletbill", "bullet-bill", "bullet bills", "bullet", "bullets",
+    "bullet enemy", "black bullet", "dark bullet", "enemy projectile", "flying bullet",
+    "missile enemy", "bullet trooper",
+
+    "bullet bill", "bulletbill", "bullet-bill", "bullet bills", "bala", "balas", "bullet", "bullets",
+    "inimigo bala", "bala preta", "bullet preto", "projétil inimigo", "bala voadora",
+
+    "буллет билл", "буллетбилл", "буллет-билл", "буллет биллы", "пуля", "пули", "bullet", "bullets",
+    "враг пуля", "черная пуля", "темная пуля", "вражеский снаряд", "летающая пуля",
+
+    "子弹比尔", "子弹比尔", "bullet-bill", "bullet bills", "子弹", "子弹们", "bullet", "bullets",
+    "子弹敌人", "黑色子弹", "暗黑子弹", "敌人投射物", "飞行子弹", "导弹敌人", "子弹兵",
+
+    "بوليت بيل", "بوليت بيل", "بوليت-بيل", "بوليت بيلز", "رصاصة", "رصاص", "bullet", "bullets",
+    "عدو رصاصة", "رصاصة سوداء", "رصاصة مظلمة", "مقذوف عدو", "رصاصة طائرة", "عدو صاروخ",
+    "جندي رصاصة"
+  ],
+  "enemy_angrysun": [
+    "angrysun", "angry sun", "angry-sun", "angrysuns", "sol enojado", "soles enojados",
+    "angry", "angries", "sol furioso", "enemigo sol", "sol que ataca", "sol", "soles", "enemigo del sol",
+    "enemigos del sol", "enemigo soleado", "sol furiosos",
+
+    "angrysun", "angry sun", "angry-sun", "angrysuns", "angry", "angries",
+    "furious sun", "sun enemy", "attacking sun", "angry sky", "hostile sun",
+    "blazing sun enemy", "solar enemy",
+
+    "angrysun", "angry sun", "angry-sun", "angrysuns", "sol raivoso", "sois raivosos",
+    "angry", "angries", "sol furioso", "inimigo sol", "sol que ataca", "angry ceu",
+
+    "энгри сан", "энгри сан", "энгри-сан", "энгри саны", "энгри", "энгриз",
+    "яростное солнце", "враг солнце", "атакующее солнце", "энгри небо", "враждебное солнце",
+    "пылающее солнце враг", "солнечный враг",
+
+    "愤怒太阳", "愤怒太阳", "angry-sun", "愤怒太阳们", "angry", "angries",
+    "狂暴太阳", "太阳敌人", "攻击太阳", "愤怒天空", "敌对太阳", "炽热太阳敌人", "太阳能敌人",
+
+    "أنجري صن", "أنجري صن", "أنجري-صن", "أنجري صنز", "أنجري", "أنجريس",
+    "شمس غاضبة", "شموس غاضبة", "عدو شمس", "شمس مهاجمة", "أنجري سماء", "شمس معادية",
+    "شمس ملتهبة عدو", "عدو شمسي"
+  ],
+
+  "block_basic": [
+    "bloque", "bloques", "block", "blocks", "ladrillo", "ladrillos", "brick", "bricks",
+    "bloque basico", "bloque marron", "bloque solido", "bloque duro", "bloque comun",
+
+    "block", "blocks", "brick", "bricks", "basic block", "brown block", "solid block",
+    "hard block", "common block", "standard block", "cube block", "tile block",
+
+    "bloco", "blocos", "block", "blocks", "tijolo", "tijolos", "brick", "bricks",
+    "bloco basico", "bloco marrom", "bloco solido", "bloco duro", "bloco comum",
+
+    "блок", "блоки", "block", "blocks", "кирпич", "кирпичи", "brick", "bricks",
+    "базовый блок", "коричневый блок", "твердый блок", "жесткий блок", "обычный блок",
+
+    "方块", "方块们", "block", "blocks", "砖块", "砖块们", "brick", "bricks",
+    "基本方块", "棕色方块", "固体方块", "硬方块", "普通方块", "标准方块", "立方方块",
+
+    "كتلة", "كتل", "block", "blocks", "طوب", "طوب", "brick", "bricks",
+    "كتلة أساسية", "كتلة بنية", "كتلة صلبة", "كتلة صلبة", "كتلة شائعة", "كتلة قياسية",
+    "كتلة مكعب", "كتلة بلاط"
+  ],
+  "block_question": [
+    "bloque pregunta", "bloque preguntas", "question block", "question blocks", "qblock", "qblocks",
+    "interrogacion", "interrogaciones", "bloque ?", "bloque ?", "bloque amarillo",
+    "bloque interrogante", "bloque sorpresa",
+
+    "question block", "question blocks", "qblock", "qblocks", "question mark block",
+    "interrogation block", "? block", "? blocks", "yellow block", "mystery block",
+    "surprise block", "lucky block",
+
+    "bloco pergunta", "blocos pergunta", "question block", "question blocks", "qblock", "qblocks",
+    "interrogacao", "interrogacoes", "bloco ?", "bloco ?", "bloco amarelo",
+    "bloco interrogante", "bloco surpresa",
+
+    "блок вопрос", "блоки вопрос", "question block", "question blocks", "qblock", "qblocks",
+    "вопрос", "вопросы", "блок ?", "блоки ?", "желтый блок", "блок знак вопроса",
+    "блок сюрприз", "блок удачи",
+
+    "问号方块", "问号方块们", "question block", "question blocks", "qblock", "qblocks",
+    "问号", "问号们", "?方块", "?方块们", "黄色方块", "疑问方块", "惊喜方块", "幸运方块",
+
+    "كتلة سؤال", "كتل سؤال", "question block", "question blocks", "qblock", "qblocks",
+    "استفهام", "استفهامات", "كتلة ؟", "كتل ؟", "كتلة صفراء", "كتلة علامة استفهام",
+    "كتلة مفاجأة", "كتلة حظ"
+  ],
+  "coin": [
+    "moneda", "monedas", "coin", "coins", "oro", "oros", "gold", "golds",
+    "moneda dorada", "moneda amarilla", "oro coleccionable", "moneda Mario",
+
+    "coin", "coins", "gold", "golds", "golden coin", "yellow coin", "collectible gold",
+    "mario coin", "currency", "treasure coin", "shiny coin",
+
+    "moeda", "moedas", "coin", "coins", "ouro", "ouros", "gold", "golds",
+    "moeda dourada", "moeda amarela", "ouro colecionavel", "moeda Mario",
+
+    "монета", "монеты", "coin", "coins", "золото", "золота", "gold", "golds",
+    "золотая монета", "желтая монета", "коллекционное золото", "монета Марио",
+
+    "金币", "金币们", "coin", "coins", "黄金", "黄金们", "gold", "golds",
+    "金色金币", "黄色金币", "可收集黄金", "马里奥金币", "货币", "宝藏金币", "闪亮金币",
+
+    "عملة", "عملات", "coin", "coins", "ذهب", "ذهوب", "gold", "golds",
+    "عملة ذهبية", "عملة صفراء", "ذهب قابل للجمع", "عملة ماريو", "عملة لامعة"
+  ],
+  "pipe": [
+    "tuberia", "tuberias", "pipe", "pipes", "tubo", "tubos", "tuber", "tubers",
+    "tuberia verde", "tubo verde", "pipe verde", "tuberia transporte", "tubo transporte",
+
+    "pipe", "pipes", "tube", "tubes", "green pipe", "transport pipe", "warp pipe",
+    "plumbing pipe", "conduit", "pipe tunnel",
+
+    "tubo", "tubos", "pipe", "pipes", "tubo", "tubos", "tuber", "tubers",
+    "tubo verde", "tubo verde", "pipe verde", "tubo transporte", "tubo transporte",
+
+    "труба", "трубы", "pipe", "pipes", "труба", "трубы", "tuber", "tubers",
+    "зеленая труба", "зеленая труба", "зеленая труба", "транспортная труба", "труба перемещения",
+
+    "管道", "管道们", "pipe", "pipes", "管子", "管子们", "tuber", "tubers",
+    "绿色管道", "绿色管子", "绿色pipe", "运输管道", "传送管道", "弯曲管道", "管道隧道",
+
+    "أنبوب", "أنابيب", "pipe", "pipes", "أنبوب", "أنابيب", "tuber", "tubers",
+    "أنبوب أخضر", "أنبوب أخضر", "pipe أخضر", "أنبوب نقل", "أنبوب انتقال", "أنبوب ملتف"
+  ],
+  "plant_piranha": [
+    "planta", "plantas", "pplant", "pplants", "piranha plant", "piranha plants", "piranha", "piranhas",
+    "planta piraña", "plantas piraña", "enemigo planta", "planta que muerde", "planta tubo",
+
+    "piranha plant", "piranha plants", "pplant", "pplants", "piranha", "piranhas",
+    "plant enemy", "biting plant", "pipe plant", "carnivorous plant", "snap plant",
+    "toothy plant", "green piranha",
+
+    "planta", "plantas", "pplant", "pplants", "piranha plant", "piranha plants", "piranha", "piranhas",
+    "planta piranha", "plantas piranha", "inimigo planta", "planta que morde", "planta tubo",
+
+    "растение", "растения", "pplant", "pplants", "пиранья растение", "пиранья растения", "пиранья", "пираньи",
+    "растение пиранья", "растения пираньи", "враг растение", "кусающее растение", "трубное растение",
+
+    "食人花", "食人花们", "pplant", "pplants", "piranha plant", "piranha plants", "piranha", "piranhas",
+    "食人花敌人", "咬人植物", "管道植物", "食肉植物", "咬合植物", "牙齿植物", "绿色食人花",
+
+    "نبات", "نباتات", "pplant", "pplants", "نبات بيرانا", "نباتات بيرانا", "بيرانا", "بيراناس",
+    "نبات بيرانا", "نباتات بيرانا", "عدو نبات", "نبات قارض", "نبات أنبوب", "نبات لاحم",
+    "نبات طقطقة", "نبات مسنن", "بيرانا أخضر"
+  ],
+  "plant_piranha_big": [
+    "planta grande", "plantas grandes", "big plant", "big plants", "planta grande piranha",
+    "plantas grandes piranha", "piranha grande", "piranhas grandes", "planta piraña gigante",
+    "enemigo planta grande", "planta que muerde grande",
+
+    "big piranha plant", "big piranha plants", "large piranha", "large piranhas",
+    "giant piranha plant", "huge piranha", "big plant enemy", "large biting plant",
+    "giant pipe plant", "oversized piranha",
+
+    "planta grande", "plantas grandes", "big plant", "big plants", "planta grande piranha",
+    "plantas grandes piranha", "piranha grande", "piranhas grandes", "planta piranha gigante",
+    "inimigo planta grande", "planta que morde grande",
+
+    "большое растение пиранья", "большие растения пираньи", "крупная пиранья", "крупные пираньи",
+    "гигантское растение пиранья", "огромная пиранья", "враг большое растение", "крупное кусающее растение",
+
+    "大食人花", "大食人花们", "big plant", "big plants", "大食人花", "大食人花们",
+    "大食人花", "大食人花们", "巨型食人花", "大植物敌人", "大咬人植物", "巨型管道植物", "超大食人花",
+
+    "نبات بيرانا كبير", "نباتات بيرانا كبيرة", "بيرانا كبيرة", "بيراناس كبيرة",
+    "نبات بيرانا عملاق", "بيرانا ضخمة", "عدو نبات كبير", "نبات قارض كبير", "نبات أنبوب عملاق",
+    "بيرانا مفرط الحجم"
+  ],
+  "mushroom": [
+    "hongo", "hongos", "mushroom", "mushrooms", "seta", "setas",
+    "hongo rojo", "hongo power up", "mushroom power", "seta roja", "hongo crecimiento",
+    "hongito", "hongitos",
+
+    "mushroom", "mushrooms", "red mushroom", "power mushroom", "growth mushroom",
+    "super mushroom", "1up mushroom", "mushroom power up", "fungus", "toadstool",
+
+    "cogumelo", "cogumelos", "mushroom", "mushrooms", "seta", "setas",
+    "cogumelo vermelho", "cogumelo power up", "mushroom power", "seta vermelha", "cogumelo crescimento",
+
+    "гриб", "грибы", "mushroom", "mushrooms", "гриб", "грибы",
+
+    "蘑菇", "蘑菇们", "mushroom", "mushrooms", "蘑菇", "蘑菇们",
+    "红蘑菇", "强化蘑菇", "成长蘑菇", "超级蘑菇", "1up蘑菇", "蘑菇强化", "真菌", "毒蘑菇",
+
+    "فطر", "فطريات", "mushroom", "mushrooms", "فطر", "فطريات",
+    "فطر أحمر", "فطر قوة", "فطر نمو", "فطر سوبر", "فطر 1up", "فطر تعزيز", "فطر سام"
+  ],
+  "flower_fire": [
+    "flor de fuego", "flor fuego", "fireflower", "fire flower", "fireflowers", "fire flowers",
+    "flor roja", "flor que dispara", "power up fuego", "flor habilidad fuego",
+
+    "fire flower", "fire flowers", "fireflower", "fireflowers", "red flower",
+    "shooting flower", "fire power up", "fire ability flower", "flame flower",
+    "blazing flower", "fire power flower",
+
+    "flor de fogo", "flor fogo", "fireflower", "fire flower", "fireflowers", "fire flowers",
+    "flor vermelha", "flor que atira", "power up fogo", "flor habilidade fogo",
+
+    "огненный цветок", "огненные цветы", "fireflower", "fire flower", "fireflowers", "fire flowers",
+    "красный цветок", "стреляющий цветок", "силовое усиление огонь", "цветок способности огонь",
+
+    "火焰花", "火焰花们", "fireflower", "fire flower", "fireflowers", "fire flowers",
+    "红花", "射击花", "火焰强化", "火焰能力花", "烈焰花", "炽热花", "火焰力量花",
+
+    "زهرة نار", "زهور نار", "fireflower", "fire flower", "fireflowers", "fire flowers",
+    "زهرة حمراء", "زهرة تطلق نار", "تعزيز نار", "زهرة قدرة نار", "زهرة لهب",
+    "زهرة ملتهبة", "زهرة قوة نار"
+  ],
+  "star": [
+    "estrella", "estrellas", "star", "stars", "invencible", "invencibles",
+    "estrella poder", "star power", "estrella invencibilidad", "estrella dorada",
+    "power up estrella", "estrella temporal",
+
+    "star", "stars", "invincible", "invincibility", "star power", "golden star",
+    "power up star", "temporary star", "super star", "invincibility star",
+    "glowing star", "magic star",
+
+    "estrela", "estrelas", "star", "stars", "invencivel", "invenciveis",
+    "estrela poder", "star power", "estrela invencibilidade", "estrela dourada",
+    "power up estrela", "estrela temporaria",
+
+    "звезда", "звезды", "star", "stars", "неуязвимый", "неуязвимость",
+    "силовая звезда", "star power", "звезда неуязвимости", "золотая звезда",
+    "силовое усиление звезда", "временная звезда", "супер звезда",
+
+    "星星", "星星们", "star", "stars", "无敌", "无敌们", "星星力量", "star power",
+    "无敌星星", "金色星星", "强化星星", "临时星星", "超级星星", "无敌星星", "发光星星", "魔法星星",
+
+    "نجمة", "نجوم", "star", "stars", "لا يقهر", "لا يقهرون", "نجمة قوة", "star power",
+    "نجمة عدم القهر", "نجمة ذهبية", "تعزيز نجمة", "نجمة مؤقتة", "نجمة سوبر",
+    "نجمة عدم القهر", "نجمة مضيئة", "نجمة سحرية"
+  ],
+  "mushroom_1up": [
+    "1up", "1-up", "1 up", "vida extra", "vidas extra", "extra life", "extra lives",
+    "one up", "one-up", "one up mushroom", "vida adicional", "bonus vida",
+
+    "1up", "1-up", "1 up", "extra life", "extra lives", "one up", "one-up",
+    "1up mushroom", "bonus life", "additional life", "life bonus", "green mushroom",
+
+    "1up", "1-up", "1 up", "vida extra", "vidas extra", "extra life", "extra lives",
+    "one up", "one-up", "one up mushroom", "vida adicional", "bonus vida",
+
+    "1up", "1-up", "1 up", "дополнительная жизнь", "дополнительные жизни", "extra life", "extra lives",
+    "one up", "one-up", "1up гриб", "бонус жизнь", "дополнительная жизнь", "зеленый гриб",
+
+    "1up", "1-up", "1 up", "extra life", "extra lives", "one up", "one-up",
+    "1up蘑菇", "奖励生命", "额外生命", "生命奖励", "绿蘑菇", "加命", "加命蘑菇",
+
+    "1up", "1-up", "1 up", "حياة إضافية", "حيوات إضافية", "extra life", "extra lives",
+    "one up", "one-up", "1up فطر", "مكافأة حياة", "حياة إضافية", "فطر أخضر"
+  ],
+  "spring": [
+    "resorte", "resortes", "spring", "springs", "trampolin", "trampolines", "trampolín", "trampolines",
+    "resorte saltarin", "spring jump", "trampolin salto", "enemigo resorte",
+
+    "spring", "springs", "trampoline", "trampolines", "bouncy spring", "jump spring",
+    "spring jump pad", "bouncing platform", "springy enemy", "elastic platform",
+
+    "mola", "molas", "spring", "springs", "trampolim", "trampolins", "trampolín", "trampolines",
+    "mola saltitante", "spring jump", "trampolim salto", "inimigo mola",
+
+    "пружина", "пружины", "spring", "springs", "трамплин", "трамплины", "trampoline", "trampolines",
+    "прыгающая пружина", "прыжковая пружина", "трамплин прыжок", "враг пружина",
+
+    "弹簧", "弹簧们", "spring", "springs", "蹦床", "蹦床们", "trampoline", "trampolines",
+    "弹跳弹簧", "跳跃弹簧", "弹簧跳板", "弹跳平台", "弹性敌人", "弹性平台",
+
+    "نابض", "نوابض", "spring", "springs", "ترامبولين", "ترامبولينات", "trampoline", "trampolines",
+    "نابض قافز", "نابض قفز", "ترامبولين قفز", "منصة قفز", "عدو نابض", "منصة مرنة"
+  ],
+  "bumper": [
+    "bumper", "bumpers", "rebotador", "rebotadores", "bumper que rebota", "bounce bumper",
+    "enemigo bumper", "bumper elastico", "nube que rebota", "nubes que rebotan", "rebotador circular",
+
+    "bumper", "bumpers", "bounce bumper", "rebound bumper", "elastic bumper",
+    "circular bumper", "bouncy enemy", "spring bumper", "deflect bumper",
+
+    "bumper", "bumpers", "rebotador", "rebotadores", "bumper que quica", "bounce bumper",
+    "inimigo bumper", "bumper elastico", "rebotador circular",
+
+    "бампер", "бамперы", "отбойник", "отбойники", "подпрыгивающий бампер", "bounce bumper",
+    "враг бампер", "эластичный бампер", "круглый отбойник",
+
+    "缓冲器", "缓冲器们", "bumper", "bumpers", "弹跳缓冲器", "bounce bumper",
+    "敌人缓冲器", "弹性缓冲器", "圆形缓冲器", "反弹缓冲器", "弹跳敌人",
+
+    "مصد", "مصاد", "bumper", "bumpers", "مصد مرتد", "bounce bumper",
+    "عدو مصد", "مصد مرن", "مصد دائري", "مصد عاكس"
+  ],
+  "noteblock": [
+    "nota musical", "notas musicales", "noteblock", "note block", "note-block", "noteblocks",
+    "bloque musical", "bloques musicales", "music note", "nota que salta",
+    "bloque nota", "musical block",
+
+    "note block", "note blocks", "noteblock", "noteblocks", "music note", "musical note",
+    "jumping note", "music block", "musical block", "note platform", "bouncy note",
+
+    "nota musical", "notas musicais", "noteblock", "note block", "note-block", "noteblocks",
+    "bloco musical", "blocos musicais", "music note", "nota que pula",
+    "bloco nota", "musical block",
+
+    "нотный блок", "нотные блоки", "noteblock", "note block", "note-block", "noteblocks",
+    "музыкальный блок", "музыкальные блоки", "музыкальная нота", "прыгающая нота",
+    "блок нота", "музыкальный блок",
+
+    "音符方块", "音符方块们", "noteblock", "note block", "note-block", "noteblocks",
+    "音乐方块", "音乐方块们", "music note", "跳跃音符", "音符方块", "音乐方块", "弹跳音符",
+
+    "مذكرة موسيقية", "مذكرات موسيقية", "نوت بلوك", "نوت بلوك", "نوت-بلوك", "نوت بلوكس",
+    "كتلة موسيقية", "كتل موسيقية", "مذكرة موسيقى", "مذكرة قافزة", "كتلة مذكرة",
+    "كتلة موسيقية", "مذكرة مرنة"
+  ],
+  "musicblock": [
+    "music block", "musicblock", "music-block", "music blocks", "bloque musica", "bloques musica",
+    "bloque musical", "bloque que suena", "music platform", "bloque sonido",
+
+    "music block", "musicblock", "music-block", "music blocks", "sound block",
+    "musical platform", "sounding block", "melody block", "tune block", "audio block",
+
+    "music block", "musicblock", "music-block", "music blocks", "bloco musica", "blocos musica",
+    "bloco musical", "bloco que soa", "music platform", "bloco som",
+
+    "музыкальный блок", "музыкальныйблок", "музыкальный-блок", "музыкальные блоки", "звуковой блок",
+    "музыкальная платформа", "звучащий блок", "мелодичный блок", "блок мелодии", "аудио блок",
+
+    "音乐方块", "音乐方块", "music-block", "music blocks", "音乐块", "音乐块们",
+    "音乐方块", "发声方块", "音乐平台", "声音方块", "旋律方块", "曲调方块", "音频方块",
+
+    "كتلة موسيقى", "ميوزك بلوك", "ميوزك-بلوك", "كتل موسيقى", "كتلة صوت",
+    "منصة موسيقية", "كتلة صادرة للصوت", "كتلة لحن", "كتلة نغمة", "كتلة صوتية"
+  ],
+  "grinder": [
+    "grinder", "grinders", "sierra", "sierras", "saw", "saws",
+    "sierra giratoria", "grinder que gira", "enemigo sierra", "sierra metalica",
+    "grinder peligroso", "saw blade",
+
+    "grinder", "grinders", "saw", "saws", "spinning saw", "rotating grinder",
+    "saw enemy", "metal saw", "dangerous grinder", "saw blade", "circular saw",
+    "cutting enemy", "blade enemy",
+
+    "grinder", "grinders", "serra", "serras", "saw", "saws",
+    "serra giratoria", "grinder que gira", "inimigo serra", "serra metalica",
+    "grinder perigoso", "saw blade",
+
+    "гриндер", "гриндеры", "пила", "пилы", "saw", "saws",
+    "вращающаяся пила", "вращающийся гриндер", "враг пила", "металлическая пила",
+    "опасный гриндер", "лезвие пилы", "круглая пила",
+
+    "磨床", "磨床们", "saw", "saws", "旋转锯", "旋转磨床", "锯敌人", "金属锯",
+    "危险磨床", "锯片", "圆锯", "切割敌人", "刀片敌人",
+
+    "جرايندر", "جرايندرز", "منشار", "مناشير", "saw", "saws",
+    "منشار دوار", "جرايندر دوار", "عدو منشار", "منشار معدني", "جرايندر خطير",
+    "شفرة منشار", "منشار دائري", "عدو قطع", "عدو شفرة"
+  ],
+  "skewer": [
+    "skewer", "skewers", "estaca", "estacas", "spike pillar", "spike pillars",
+    "pilar pinchos", "estaca que se mueve", "enemigo estaca", "pilar que aplasta", "cosa que aplasta",
+    "cosas que aplastan",
+
+    "skewer", "skewers", "spike pillar", "spike pillars", "moving spike pillar",
+    "crushing pillar", "spike column", "piercing enemy", "vertical spike",
+    "sliding skewer", "pillar trap",
+
+    "skewer", "skewers", "estaca", "estacas", "spike pillar", "spike pillars",
+    "pilar espinhos", "estaca que se move", "inimigo estaca", "pilar que esmaga",
+
+    "скивер", "скиверы", "шип колонна", "шип колонны", "движущаяся шип колонна",
+    "давящая колонна", "колонна шипов", "пронзающий враг", "вертикальный шип",
+    "скользящий скивер", "ловушка колонна",
+
+    "串刺", "串刺们", "spike pillar", "spike pillars", "移动尖刺柱", "压碎柱子",
+    "尖刺柱子", "穿刺敌人", "垂直尖刺", "滑动串刺", "柱子陷阱",
+
+    "سكيور", "سكيورز", "عمود شوك", "أعمدة شوك", "spike pillar", "spike pillars",
+    "عمود شوك متحرك", "عمود ساحق", "عمود أشواك", "عدو ثاقب", "شوك عمودي",
+    "سكيور منزلق", "فخ عمود"
+  ],
+  "firebar": [
+    "firebar", "fire bar", "fire-bar", "firebars", "barra de fuego", "barras de fuego",
+    "fire bar enemy", "barra giratoria fuego", "enemigo fuego giratorio", "fire segment",
+
+    "fire bar", "fire bars", "firebar", "firebars", "rotating fire bar", "spinning fire",
+    "fire segment enemy", "flame bar", "blazing bar", "fire chain", "rotating flame",
+
+    "firebar", "fire bar", "fire-bar", "firebars", "barra de fogo", "barras de fogo",
+    "fire bar enemy", "barra giratoria fogo", "inimigo fogo giratorio", "fire segment",
+
+    "файербар", "файер бар", "файер-бар", "файербары", "огненная полоса", "огненные полосы",
+    "враг огненная полоса", "вращающаяся огненная полоса", "вращающийся огонь враг", "огненный сегмент",
+
+    "火条", "火条", "fire-bar", "firebars", "rotating fire bar", "spinning fire",
+    "火段敌人", "火焰条", "炽热条", "火焰链", "旋转火焰",
+
+    "فاير بار", "فاير بار", "فاير-بار", "فاير بارز", "شريط نار", "أشرطة نار",
+    "عدو شريط نار", "شريط نار دوار", "عدو نار دوار", "شريحة نار", "شريط لهب",
+    "شريط مشتعل", "سلسلة نار", "لهب دوار"
+  ],
+  "chomp": [
+    "chomp", "chomps", "cadena", "cadenas", "chain chomp", "chain chomps",
+    "enemigo cadena", "chomp que muerde", "bola cadena", "enemigo mordedor", "perro", "perros",
+
+    "chain chomp", "chain chomps", "chomp", "chomps", "chain enemy", "biting chomp",
+    "ball chain enemy", "snapping enemy", "tethered enemy", "chomping ball",
+
+    "chomp", "chomps", "cadeia", "cadeias", "chain chomp", "chain chomps",
+    "inimigo cadeia", "chomp que morde", "bola cadeia", "inimigo mordedor",
+
+    "чомп", "чомпы", "цепь", "цепи", "chain chomp", "chain chomps",
+    "враг цепь", "кусающий чомп", "шар цепь враг", "щелкающий враг", "привязанный враг",
+
+    "链球", "链球们", "chain chomp", "chain chomps", "chomp", "chomps", "链条敌人",
+    "咬人链球", "球链敌人", "弹咬敌人", "拴系敌人", "咬合球",
+
+    "تشومب", "تشومبس", "سلسلة", "سلاسل", "chain chomp", "chain chomps",
+    "عدو سلسلة", "تشومب قارض", "عدو كرة سلسلة", "عدو طقطقة", "عدو مربوط",
+    "كرة قاضمة"
+  ],
+  "cloud_platform": [
+    "plataforma nube", "plataforma nubes", "cloud platform", "cloud platforms",
+    "nube plataforma", "nubes plataforma", "plataforma que flota", "nube que camina",
+    "enemigo nube plataforma", "plataforma algodon",
+
+    "cloud platform", "cloud platforms", "floating platform", "walking cloud",
+    "cloud walkway", "airy platform", "fluffy platform", "sky platform",
+    "cloud bridge", "soft platform",
+
+    "plataforma nuvem", "plataforma nuvens", "cloud platform", "cloud platforms",
+    "nuvem plataforma", "nuvens plataforma", "plataforma que flutua", "nuvem que anda",
+    "inimigo nuvem plataforma", "plataforma algodao",
+
+    "облачная платформа", "облачные платформы", "cloud platform", "cloud platforms",
+    "облако платформа", "облака платформы", "парящая платформа", "ходячее облако",
+    "враг облачная платформа", "пушистая платформа",
+
+    "云平台", "云平台们", "cloud platform", "cloud platforms", "云朵平台", "云朵平台们",
+    "漂浮平台", "行走云朵", "云朵走道", "空气平台", "蓬松平台", "天空平台", "云桥", "柔软平台",
+
+    "منصة سحابة", "منصات سحابة", "cloud platform", "cloud platforms", "سحابة منصة",
+    "سحاب منصات", "منصة عائمة", "سحابة ماشية", "ممر سحابة", "منصة هوائية",
+    "منصة رقيقة", "منصة سماء", "جسر سحابة", "منصة ناعمة"
+  ],
+  "platform_basic": [
+    "plataforma", "plataformas", "platform", "platforms",
+    "plataforma basica", "plataforma solida", "plataforma comun", "plataforma estandar",
+
+    "platform", "platforms", "basic platform", "solid platform", "standard platform",
+    "common platform", "flat platform", "ground platform", "stable platform",
+
+    "plataforma", "plataformas", "platform", "platforms",
+    "plataforma basica", "plataforma solida", "plataforma comum", "plataforma padrao",
+
+    "платформа", "платформы", "platform", "platforms",
+    "базовая платформа", "твердая платформа", "стандартная платформа", "обычная платформа",
+
+    "平台", "平台们", "platform", "platforms",
+    "基本平台", "固体平台", "标准平台", "普通平台", "平坦平台", "地面平台", "稳定平台",
+
+    "منصة", "منصات", "platform", "platforms",
+    "منصة أساسية", "منصة صلبة", "منصة قياسية", "منصة شائعة", "منصة مسطحة",
+    "منصة أرضية", "منصة مستقرة"
+  ],
+  "platform_mushroom": [
+    "plataforma hongo", "plataforma hongos", "mushroom platform", "mushroom platforms",
+    "plataforma que crece", "hongo plataforma", "plataforma expansible",
+    "enemigo plataforma hongo", "plataforma que se extiende",
+
+    "mushroom platform", "mushroom platforms", "growing platform", "expanding platform",
+    "mushroom lift", "fungus platform", "extendable platform", "bouncy mushroom platform",
+
+    "plataforma cogumelo", "plataforma cogumelos", "mushroom platform", "mushroom platforms",
+    "plataforma que cresce", "cogumelo plataforma", "plataforma expansivel",
+    "inimigo plataforma cogumelo", "plataforma que se estende",
+
+    "грибная платформа", "грибные платформы", "mushroom platform", "mushroom platforms",
+    "растущая платформа", "гриб платформа", "расширяемая платформа", "враг грибная платформа",
+
+    "蘑菇平台", "蘑菇平台们", "mushroom platform", "mushroom platforms",
+    "生长平台", "蘑菇平台", "可扩展平台", "敌人蘑菇平台", "延伸平台", "弹跳蘑菇平台",
+
+    "منصة فطر", "منصات فطر", "mushroom platform", "mushroom platforms",
+    "منصة نامية", "فطر منصة", "منصة قابلة للتوسع", "عدو منصة فطر", "منصة ممتدة",
+    "منصة فطر مرنة"
+  ],
+  "bridge": [
+    "puente", "puentes", "bridge", "bridges",
+    "puente basico", "puente madera", "puente cuerda", "puente colgante",
+    "enemigo puente", "puente que se rompe",
+
+    "bridge", "bridges", "basic bridge", "wooden bridge", "rope bridge",
+    "suspension bridge", "breakable bridge", "collapsing bridge", "bridge enemy",
+
+    "ponte", "pontes", "bridge", "bridges",
+    "ponte basica", "ponte madeira", "ponte corda", "ponte suspensa",
+    "inimigo ponte", "ponte que quebra",
+
+    "мост", "мосты", "bridge", "bridges",
+    "базовый мост", "деревянный мост", "веревочный мост", "подвесной мост",
+    "враг мост", "разрушаемый мост",
+
+    "桥", "桥们", "bridge", "bridges",
+    "基本桥", "木桥", "绳桥", "吊桥", "敌人桥", "可破坏桥", "坍塌桥",
+
+    "جسر", "جسور", "bridge", "bridges",
+    "جسر أساسي", "جسر خشبي", "جسر حبل", "جسر معلق", "عدو جسر",
+    "جسر قابل للكسر", "جسر منهار"
+  ],
+  "platform_onoff": [
+    "plataforma on off", "plataforma onoff", "plataforma interruptor", "plataformas interruptor",
+    "onoff platform", "onoff platforms", "plataforma que aparece", "plataforma temporal",
+    "enemigo interruptor", "plataforma switch", "plataformas on off", "plataformas onoff",
+
+    "on off platform", "onoff platform", "onoff platforms", "switch platform",
+    "appearing platform", "temporary platform", "toggle platform", "activated platform",
+    "on/off bridge", "trigger platform",
+
+    "plataforma on off", "plataforma onoff", "plataforma interruptor", "plataformas interruptor",
+    "onoff platform", "onoff platforms", "plataforma que aparece", "plataforma temporaria",
+    "inimigo interruptor", "plataforma switch",
+
+    "платформа вкл выкл", "платформа вклвыкл", "платформа переключатель", "платформы переключатель",
+    "onoff platform", "onoff platforms", "появляющаяся платформа", "временная платформа",
+    "враг переключатель", "платформа триггер",
+
+    "开关平台", "开关平台们", "onoff platform", "onoff platforms", "switch platform",
+    "出现平台", "临时平台", "切换平台", "激活平台", "开关桥", "触发平台",
+
+    "منصة تشغيل إيقاف", "منصة أون أوف", "منصة مفتاح", "منصات مفتاح",
+    "onoff platform", "onoff platforms", "منصة تظهر", "منصة مؤقتة",
+    "عدو مفتاح", "منصة تبديل", "منصة مشغل"
+  ],
+  "block_onoff": [
+    "bloque on off", "bloque onoff", "bloque interruptor", "bloques interruptor",
+    "onoff block", "onoff blocks", "bloque que aparece", "bloque temporal",
+    "enemigo bloque interruptor", "bloque switch", "bloques on off", "bloques onoff",
+
+    "on off block", "onoff block", "onoff blocks", "switch block",
+    "appearing block", "temporary block", "toggle block", "activated block",
+    "on/off cube", "trigger block",
+
+    "bloco on off", "bloco onoff", "bloco interruptor", "blocos interruptor",
+    "onoff block", "onoff blocks", "bloco que aparece", "bloco temporario",
+    "inimigo bloco interruptor", "bloco switch",
+
+    "блок вкл выкл", "блок вклвыкл", "блок переключатель", "блоки переключатель",
+    "onoff block", "onoff blocks", "появляющийся блок", "временный блок",
+    "враг блок переключатель", "блок триггер",
+
+    "开关方块", "开关方块们", "onoff block", "onoff blocks", "switch block",
+    "出现方块", "临时方块", "切换方块", "激活方块", "开关立方体", "触发方块",
+
+    "كتلة تشغيل إيقاف", "كتلة أون أوف", "كتلة مفتاح", "كتل مفتاح",
+    "onoff block", "onoff blocks", "كتلة تظهر", "كتلة مؤقتة",
+    "عدو كتلة مفتاح", "كتلة تبديل", "كتلة مشغل"
+  ],
+  "lava_lift": [
+    "lava lift", "lava lifts", "plataforma lava", "plataformas lava", "lava platform", "lava platforms",
+    "plataforma fundida", "lift de lava", "enemigo lava plataforma", "plataforma magma",
+
+    "lava lift", "lava lifts", "lava platform", "lava platforms", "molten platform",
+    "lava elevator", "magmatic platform", "hot platform enemy", "floating lava platform",
+
+    "lava lift", "lava lifts", "plataforma lava", "plataformas lava", "lava platform", "lava platforms",
+    "plataforma fundida", "lift de lava", "inimigo lava plataforma", "plataforma magma",
+
+    "лава лифт", "лава лифты", "лава платформа", "лава платформы", "lava platform", "lava platforms",
+    "расплавленная платформа", "лава элеватор", "враг лава платформа", "магматическая платформа",
+
+    "熔岩升降台", "熔岩升降台们", "lava platform", "lava platforms", "熔岩平台", "熔岩平台们",
+    "熔融平台", "熔岩电梯", "敌人熔岩平台", "岩浆平台", "漂浮熔岩平台",
+
+    "لافا ليفت", "لافا ليفتس", "منصة حمم", "منصات حمم", "lava platform", "lava platforms",
+    "منصة منصهرة", "مصعد حمم", "عدو منصة حمم", "منصة ماغما", "منصة حمم عائمة"
+  ],
+  "cannon": [
+    "cannon", "cannons", "canon", "canones", "cañon", "cañones",
+    "cañon enemigo", "cannon que dispara", "enemigo disparo", "cannon fijo",
+
+    "cannon", "cannons", "cannon enemy", "shooting cannon", "firing cannon",
+    "fixed cannon", "bullet cannon", "projectile cannon", "enemy turret",
+
+    "canhao", "canhoes", "cannon", "cannons", "canon", "canones",
+    "canhao inimigo", "canhao que atira", "inimigo disparo", "canhao fixo",
+
+    "пушка", "пушки", "cannon", "cannons", "канон", "каноны",
+    "враг пушка", "стреляющая пушка", "стреляющая пушка", "фиксированная пушка",
+    "пушка с пулями", "снарядная пушка", "вражеская турель",
+
+    "大炮", "大炮们", "cannon", "cannons", "canon", "canones",
+    "大炮敌人", "射击大炮", "发射大炮", "固定大炮", "子弹大炮", "投射物大炮", "敌人炮塔",
+
+    "مدفع", "مدافع", "cannon", "cannons", "كانون", "كانونز",
+    "عدو مدفع", "مدفع يطلق نار", "مدفع يطلق", "مدفع ثابت", "مدفع رصاص",
+    "مدفع مقذوفات", "برج عدو"
+  ],
+  "cannon_red": [
+    "cañon rojo", "cañones rojos", "cannon red", "cannons red", "red cannon", "red cannons",
+    "cañon que dispara rojo", "cannon rojo enemigo", "disparo rojo", "cannon rojo fijo",
+
+    "red cannon", "red cannons", "red cannon enemy", "red shooting cannon",
+    "red firing cannon", "fixed red cannon", "red bullet cannon", "red projectile cannon",
+
+    "canhao vermelho", "canhoes vermelhos", "cannon red", "cannons red", "red cannon", "red cannons",
+    "canhao que atira vermelho", "cannon vermelho inimigo", "disparo vermelho", "canhao vermelho fixo",
+
+    "красная пушка", "красные пушки", "red cannon", "red cannons", "красный канон", "красные каноны",
+    "красная стреляющая пушка", "враг красная пушка", "красный выстрел", "фиксированная красная пушка",
+
+    "红色大炮", "红色大炮们", "red cannon", "red cannons", "红色canon", "红色canones",
+    "红色射击大炮", "红色大炮敌人", "红色射击", "固定红色大炮", "红色子弹大炮", "红色投射物大炮",
+
+    "مدفع أحمر", "مدافع حمراء", "cannon red", "cannons red", "red cannon", "red cannons",
+    "مدفع يطلق أحمر", "عدو مدفع أحمر", "إطلاق نار أحمر", "مدفع أحمر ثابت",
+    "مدفع رصاص أحمر", "مدفع مقذوفات أحمر"
+  ],
+  "egg": [
+    "capsula", "capsulas", "egg", "eggs", "huevo", "huevos", "yoshi egg", "yoshi eggs",
+    "huevo yoshi", "capsula yoshi", "huevo que eclosiona", "enemigo huevo", "huevo de yoshi", "huevos de Yoshi",
+    "yoshi", "yoshis",
+
+    "egg", "eggs", "yoshi egg", "yoshi eggs", "capsule", "capsules",
+    "hatching egg", "yoshi capsule", "egg enemy", "dinosaur egg", "spotted egg",
+
+    "capsula", "capsulas", "egg", "eggs", "ovo", "ovos", "yoshi egg", "yoshi eggs",
+    "ovo yoshi", "capsula yoshi", "ovo que eclode", "inimigo ovo",
+
+    "капсула", "капсулы", "egg", "eggs", "яйцо", "яйца", "yoshi egg", "yoshi eggs",
+    "яйцо йоши", "капсула йоши", "вылупляющееся яйцо", "враг яйцо", "яйцо динозавра",
+
+    "胶囊", "胶囊们", "egg", "eggs", "蛋", "蛋们", "yoshi egg", "yoshi eggs",
+    "耀西蛋", "耀西胶囊", "孵化蛋", "敌人蛋", "恐龙蛋", "斑点蛋",
+
+    "كبسولة", "كبسولات", "egg", "eggs", "بيضة", "بيض", "yoshi egg", "yoshi eggs",
+    "بيضة يوشي", "كبسولة يوشي", "بيضة تفقس", "عدو بيضة", "بيضة ديناصور", "بيضة منقطة"
+  ],
+  "key": [
+    "llave", "llaves", "key", "keys",
+    "llave dorada", "llave nivel", "key para puerta", "llave coleccionable",
+
+    "key", "keys", "golden key", "level key", "door key", "collectible key",
+    "treasure key", "unlock key", "puzzle key",
+
+    "chave", "chaves", "key", "keys",
+    "chave dourada", "chave nivel", "key para porta", "chave colecionavel",
+
+    "ключ", "ключи", "key", "keys",
+    "золотой ключ", "ключ уровня", "ключ для двери", "коллекционный ключ",
+
+    "钥匙", "钥匙们", "key", "keys",
+    "金钥匙", "关卡钥匙", "门钥匙", "可收集钥匙", "宝藏钥匙", "解锁钥匙", "谜题钥匙",
+
+    "مفتاح", "مفاتيح", "key", "keys",
+    "مفتاح ذهبي", "مفتاح مستوى", "مفتاح باب", "مفتاح قابل للجمع",
+    "مفتاح كنز", "مفتاح فتح", "مفتاح لغز"
+  ],
+  "checkpoint": [
+    "checkpoint", "checkpoints", "punto control", "puntos control", "bandera medio",
+    "bandera checkpoints", "checkpoint bandera", "punto de guardado", "bandera guardar",
+
+    "checkpoint", "checkpoints", "mid flag", "midpoint flag", "save flag",
+    "save point", "checkpoint flag", "respawn flag", "progress flag",
+
+    "checkpoint", "checkpoints", "ponto controle", "pontos controle", "bandeira meio",
+    "bandeira checkpoints", "checkpoint bandeira", "ponto de salvamento", "bandeira salvar",
+
+    "чекпоинт", "чекпоинты", "средний флаг", "флаг середины", "флаг сохранения",
+    "точка сохранения", "флаг чекпоинта", "флаг возрождения", "флаг прогресса",
+
+    "检查点", "检查点们", "checkpoint", "checkpoints", "中点旗", "中点旗帜",
+    "保存旗", "存档点", "检查点旗", "重生旗", "进度旗",
+
+    "نقطة تفتيش", "نقاط تفتيش", "checkpoint", "checkpoints", "علم منتصف",
+    "علم نقطة منتصف", "علم حفظ", "نقطة حفظ", "علم نقطة تفتيش", "علم إعادة ظهور",
+    "علم تقدم"
+  ],
+  "arrow": [
+    "flecha", "flechas", "arrow", "arrows",
+    "flecha direccion", "flecha que indica", "arrow guia", "enemigo flecha",
+
+    "arrow", "arrows", "direction arrow", "guide arrow", "pointer arrow",
+    "navigation arrow", "sign arrow", "indicator arrow", "arrow enemy",
+
+    "seta", "setas", "arrow", "arrows",
+    "seta direcao", "seta que indica", "arrow guia", "inimigo seta",
+
+    "стрелка", "стрелки", "arrow", "arrows",
+    "стрелка направления", "направляющая стрелка", "стрелка указатель", "враг стрелка",
+
+    "箭头", "箭头们", "arrow", "arrows",
+    "方向箭头", "指示箭头", "引导箭头", "导航箭头", "标志箭头", "指示器箭头", "箭头敌人",
+
+    "سهم", "أسهم", "arrow", "arrows",
+    "سهم اتجاه", "سهم إرشاد", "سهم مؤشر", "سهم ملاحة", "سهم علامة",
+    "سهم مؤشر", "عدو سهم"
+  ],
+  "claw": [
+    "claw", "claws", "garra", "garras", "claw machine", "claw machines",
+    "maquina garra", "enemigo garra", "claw que atrapa", "garra atrapadora",
+
+    "claw", "claws", "claw machine", "claw machines", "grabbing claw", "trapping claw",
+    "mechanical claw", "crane claw", "catch claw", "claw enemy", "gripping claw",
+
+    "garra", "garras", "claw", "claws", "maquina garra", "maquinas garra",
+    "inimigo garra", "garra que pega", "garra pegadora", "claw machine",
+
+    "коготь", "когти", "claw", "claws", "машина коготь", "машины когти",
+    "враг коготь", "хватающий коготь", "ловящий коготь", "механический коготь",
+    "кран коготь", "ловящий коготь", "враг коготь", "сжимающий коготь",
+
+    "爪子", "爪子们", "claw", "claws", "爪子机", "爪子机们",
+    "敌人爪子", "抓取爪子", "捕捉爪子", "机械爪", "起重机爪", "捕获爪", "敌人爪子", "抓握爪",
+
+    "مخلب", "مخالب", "claw", "claws", "آلة مخلب", "آلات مخلب",
+    "عدو مخلب", "مخلب يمسك", "مخلب قانص", "مخلب ميكانيكي", "مخلب رافعة",
+    "مخلب قانص", "عدو مخلب", "مخلب قابض"
+  ],
+  "coin_pink": [
+    "moneda rosada", "monedas rosadas", "pink coin", "pink coins", "moneda especial",
+    "monedas especiales", "moneda rosa", "coin rosa", "moneda coleccionable rosa", "moneda roja", "monedas rojas",
+    "obj_pink_coin_res",
+
+    "pink coin", "pink coins", "special coin", "special coins", "rose coin",
+    "collectible pink coin", "bonus pink coin", "rare pink coin", "pink currency", "red coins",
+
+    "moeda rosa", "moedas rosas", "pink coin", "pink coins", "moeda especial",
+    "moedas especiais", "moeda rosa", "coin rosa", "moeda colecionavel rosa",
+
+    "розовая монета", "розовые монеты", "pink coin", "pink coins", "специальная монета",
+    "специальные монеты", "монета роза", "коллекционная розовая монета", "бонус розовая монета",
+
+    "粉色金币", "粉色金币们", "pink coin", "pink coins", "特殊金币", "特殊金币们",
+    "玫瑰金币", "可收集粉色金币", "奖励粉色金币", "稀有粉色金币", "粉色货币",
+
+    "عملة وردية", "عملات وردية", "pink coin", "pink coins", "عملة خاصة",
+    "عملات خاصة", "عملة زهرية", "عملة قابلة للجمع وردية", "عملة مكافأة وردية",
+    "عملة وردية نادرة", "عملة وردية"
+  ],
+  "coin_ice": [
+    "moneda hielo", "monedas hielo", "ice coin", "ice coins", "moneda congelada",
+    "monedas congeladas", "moneda fria", "coin hielo", "moneda coleccionable hielo",
+
+    "ice coin", "ice coins", "frozen coin", "frozen coins", "cold coin",
+    "collectible ice coin", "bonus ice coin", "rare ice coin", "ice currency",
+    "crystal coin", "frost coin",
+
+    "moeda gelo", "moedas gelo", "ice coin", "ice coins", "moeda congelada",
+    "moedas congeladas", "moeda fria", "coin gelo", "moeda colecionavel gelo",
+
+    "ледяная монета", "ледяные монеты", "ice coin", "ice coins", "замороженная монета",
+    "замороженные монеты", "холодная монета", "коллекционная ледяная монета", "бонус ледяная монета",
+
+    "寒冰金币", "寒冰金币们", "ice coin", "ice coins", "冻结金币", "冻结金币们",
+    "寒冷金币", "可收集寒冰金币", "奖励寒冰金币", "稀有寒冰金币", "寒冰货币", "水晶金币", "霜冻金币",
+
+    "عملة جليد", "عملات جليد", "ice coin", "ice coins", "عملة مجمدة",
+    "عملات مجمدة", "عملة باردة", "عملة قابلة للجمع جليد", "عملة مكافأة جليد",
+    "عملة جليد نادرة", "عملة جليد", "عملة كريستال", "عملة صقيع"
+  ],
+  "pow": [
+    "pow", "pow block", "pow-block", "pow blocks", "bloque pow", "bloques pow",
+    "bloque que explota", "pow que golpea", "enemigo pow", "bloque impacto",
+
+    "pow", "pow block", "pow-block", "pow blocks", "impact block", "shock block",
+    "explosive block", "ground pound block", "screen clear block", "pow enemy",
+
+    "pow", "pow bloco", "pow-bloco", "pow blocos", "bloco pow", "blocos pow",
+    "bloco que explode", "pow que golpeia", "inimigo pow", "bloco impacto",
+
+    "пау", "пау блок", "пау-блок", "пау блоки", "блок пау", "блоки пау",
+    "взрывной блок", "ударный блок пау", "враг пау", "блок удара",
+
+    "POW", "POW方块", "POW-方块", "POW方块们", "pow block", "pow blocks",
+    "爆炸方块", "冲击POW", "敌人POW", "冲击方块", "震动方块", "清屏方块", "POW敌人",
+
+    "باو", "كتلة باو", "باو-كتلة", "كتل باو", "كتلة باو", "كتل باو",
+    "كتلة متفجرة", "باو ضارب", "عدو باو", "كتلة تأثير", "كتلة صدمة",
+    "كتلة تفجير", "كتلة مسح شاشة", "عدو باو"
+  ],
+  "pswitch": [
+    "pswitch", "p switch", "p-switch", "pswitches", "interruptor p", "interruptores p",
+    "switch p", "interruptor que cambia", "p switch bloque", "enemigo interruptor p",
+
+    "p switch", "p-switch", "pswitch", "pswitches", "p button", "p buttons",
+    "toggle switch", "transform switch", "coin switch", "block switch", "p trigger",
+
+    "pswitch", "p switch", "p-switch", "pswitches", "interruptor p", "interruptores p",
+    "switch p", "interruptor que muda", "p switch bloco", "inimigo interruptor p",
+
+    "p свитч", "p свитч", "p-свитч", "p свитчи", "переключатель p", "переключатели p",
+    "свитч p", "переключатель который меняет", "p свитч блок", "враг переключатель p",
+
+    "P开关", "P开关", "p-switch", "pswitches", "P按钮", "P按钮们",
+    "切换开关", "变形开关", "金币开关", "方块开关", "P触发器", "变换开关",
+
+    "بي سويتش", "بي سويتش", "بي-سويتش", "بي سويتشيز", "مفتاح بي", "مفاتيح بي",
+    "سويتش بي", "مفتاح يغير", "بي سويتش كتلة", "عدو مفتاح بي", "مفتاح تبديل",
+    "مفتاح تحويل", "مفتاح عملات", "مفتاح كتل", "مشغل بي"
+  ],
+  "rails": [
+    "rieles", "rails", "vias", "tracks", "rail", "rail track", "track enemy",
+    "enemigo riel", "via que se mueve", "plataforma riel", "riel",
+
+    "rails", "rail", "tracks", "track", "rail track", "train track",
+    "moving track", "rail platform", "track enemy", "rail enemy", "sliding rail",
+
+    "trilhos", "rails", "vias", "tracks", "rail", "rail track", "track enemy",
+    "inimigo trilho", "via que se move", "plataforma trilho",
+
+    "рельсы", "рельс", "пути", "трек", "рельсовый путь", "поезд путь",
+    "движущийся путь", "рельсовая платформа", "враг путь", "враг рельс", "скользящий рельс",
+
+    "轨道", "轨道们", "rails", "rail", "tracks", "track", "rail track", "train track",
+    "移动轨道", "轨道平台", "轨道敌人", "轨道敌人", "滑动轨道",
+
+    "قضبان", "سكة", "مسارات", "مسار", "قضيب مسار", "مسار قطار",
+    "مسار متحرك", "منصة قضبان", "عدو مسار", "عدو قضيب", "قضيب منزلق"
+  ],
+  "whirlpool": [
+    "torbellino", "torbellinos", "whirlpool", "whirlpools", "remolino", "remolinos",
+    "torbellino agua", "whirlpool que succiona", "enemino remolino", "corriente circular",
+    "tornado", "tornados",
+
+    "whirlpool", "whirlpools", "vortex", "vortexes", "swirling water", "suction whirlpool",
+    "water vortex enemy", "circular current", "spinning water", "draining whirlpool",
+
+    "redemoinho", "redemoinhos", "whirlpool", "whirlpools", "remoinho", "remoinhos",
+    "redemoinho agua", "whirlpool que suga", "inimigo remoinho", "corrente circular",
+
+    "водоворот", "водовороты", "whirlpool", "whirlpools", "вихрь", "вихри",
+    "водяной вихрь", "засасывающий водоворот", "враг водоворот", "круговое течение",
+
+    "漩涡", "漩涡们", "whirlpool", "whirlpools", "vortex", "vortexes", "旋转水流",
+    "吸力漩涡", "水漩涡敌人", "环形水流", "旋转水", "排水漩涡",
+
+    "دوامة", "دوامات", "whirlpool", "whirlpools", "دوامة", "دوامات",
+    "دوامة ماء", "دوامة تمتص", "عدو دوامة", "تيار دائري", "ماء دوار",
+    "دوامة تصريف"
+  ],
+  "flamethrower": [
+    "soplete", "sopletes", "flamethrower", "flamethrowers", "lanzallamas", "lanzallamas",
+    "soplete fuego", "flamethrower que dispara", "enemigo fuego soplete", "lanza fuego fijo",
+
+    "flamethrower", "flamethrowers", "fire shooter", "fire emitter", "blowtorch",
+    "fixed flamethrower", "fire jet enemy", "continuous flame", "wall flamethrower",
+
+    "soplete", "sopletes", "flamethrower", "flamethrowers", "lanca chamas", "lanca chamas",
+    "soplete fogo", "flamethrower que atira", "inimigo fogo soplete", "lanca fogo fixo",
+
+    "горелка", "горелки", "огнемет", "огнеметы", "зажигалка", "зажигалки",
+    "огненная горелка", "огнемет который стреляет", "враг огонь горелка", "фиксированный огнемет",
+
+    "喷火器", "喷火器们", "flamethrower", "flamethrowers", "火焰喷射器", "火焰喷射器们",
+    "喷火喷火器", "射击火焰喷射器", "敌人火焰喷火器", "固定火焰喷射器", "火焰喷射敌人",
+    "连续火焰", "墙壁火焰喷射器",
+
+    "مشعل", "مشاعل", "flamethrower", "flamethrowers", "قاذف لهب", "قاذفات لهب",
+    "مشعل نار", "flamethrower يطلق نار", "عدو نار مشعل", "قاذف لهب ثابت",
+    "عدو نفاثة نار", "لهب مستمر", "قاذف لهب جدار"
+  ],
+  "icicle": [
+    "icicle", "icicles", "caramelo hielo", "caramelos hielo", "ice spike", "ice spikes",
+    "carambano", "carambanos", "pua hielo", "enemigo hielo puntiagudo", "icicle que cae",
+
+    "icicle", "icicles", "ice spike", "ice spikes", "frozen spike", "falling icicle",
+    "sharp ice enemy", "hanging icicle", "ceiling icicle", "pointed ice", "crystal ice spike",
+
+    "pingente gelo", "pingentes gelo", "icicle", "icicles", "ice spike", "ice spikes",
+    "carambano", "carambanos", "pua gelo", "inimigo gelo pontiagudo", "icicle que cai",
+    "сосулька", "сосульки", "ледяной шип", "ледяные шипы", "замороженный шип", "падающая сосулька",
+    "острый лед враг", "висящая сосулька", "потолочная сосулька", "заостренный лед",
+
+    "冰柱", "冰柱们", "icicle", "icicles", "ice spike", "ice spikes", "冰冻尖刺",
+    "掉落冰柱", "尖锐冰敌人", "悬挂冰柱", "天花板冰柱", "尖冰", "水晶冰刺",
+
+    "ناتئ جليدي", "نواتئ جليدية", "icicle", "icicles", "شوك جليد", "أشواك جليد",
+    "جليد مجمد", "ناتئ جليدي ساقط", "عدو جليد حاد", "ناتئ جليدي معلق",
+    "ناتئ جليدي سقف", "جليد مدبب", "شوك جليد كريستال"
+  ],
+  "block_hidden": [
+    "bloque oculto", "bloques ocultos", "hidden block", "hidden blocks", "bloque invisible",
+    "bloques invisibles", "bloque fantasma", "bloque que aparece", "bloque secreto",
+
+    "hidden block", "hidden blocks", "invisible block", "invisible blocks", "ghost block",
+    "appearing block", "secret block", "invisible cube", "phantom block", "stealth block",
+
+    "bloco oculto", "blocos ocultos", "hidden block", "hidden blocks", "bloco invisivel",
+    "blocos invisiveis", "bloco fantasma", "bloco que aparece", "bloco secreto",
+
+    "скрытый блок", "скрытые блоки", "hidden block", "hidden blocks", "невидимый блок",
+    "невидимые блоки", "блок призрак", "появляющийся блок", "секретный блок",
+
+    "隐藏方块", "隐藏方块们", "hidden block", "hidden blocks", "隐形方块", "隐形方块们",
+    "幽灵方块", "出现方块", "秘密方块", "隐形立方体", "幻影方块", "潜行方块",
+
+    "كتلة مخفية", "كتل مخفية", "hidden block", "hidden blocks", "كتلة غير مرئية",
+    "كتل غير مرئية", "كتلة شبح", "كتلة تظهر", "كتلة سرية", "مكعب غير مرئي",
+    "كتلة شبح", "كتلة تسلل"
+  ],
+  "block_rock": [
+    "bloque roca", "bloque rocas", "rock block", "rock blocks", "bloque piedra",
+    "bloques piedra", "bloques de piedra", "bloque solido roca", "bloque pesado", "bloque que cae roca",
+
+    "rock block", "rock blocks", "stone block", "stone blocks", "heavy block",
+    "solid rock block", "falling rock block", "boulder block", "crushing rock block",
+    "granite block", "mineral block",
+
+    "bloco rocha", "blocos rocha", "rock block", "rock blocks", "bloco pedra",
+    "blocos pedra", "bloco solido rocha", "bloco pesado", "bloco que cai rocha",
+
+    "каменный блок", "каменные блоки", "rock block", "rock blocks", "каменный блок",
+    "каменные блоки", "тяжелый блок", "твердый каменный блок", "падающий каменный блок",
+
+    "岩石方块", "岩石方块们", "rock block", "rock blocks", "石头方块", "石头方块们",
+    "重方块", "固体岩石方块", "掉落岩石方块", "巨石方块", "压碎岩石方块", "花岗岩方块", "矿物方块",
+
+    "كتلة صخرية", "كتل صخرية", "rock block", "rock blocks", "كتلة حجرية",
+    "كتل حجرية", "كتلة ثقيلة", "كتلة صخرية صلبة", "كتلة صخرية ساقطة",
+    "كتلة صخرة كبيرة", "كتلة صخرية ساحقة", "كتلة جرانيت", "كتلة معدنية"
+  ],
+  "block_ice": [
+    "bloque hielo", "bloques hielo", "bloques de hielo", "ice block", "ice blocks",
+    "bloque congelado", "bloque resbaladizo", "bloque frio", "bloque deslizante",
+    "enemigo bloque hielo", "bloque cristal hielo",
+
+    "ice block", "ice blocks", "frozen block", "slippery block", "cold block",
+    "sliding block", "crystal ice block", "glacier block", "frost block", "icy cube",
+
+    "bloco gelo", "blocos gelo", "ice block", "ice blocks",
+    "bloco congelado", "bloco escorregadio", "bloco frio", "bloco deslizante",
+    "inimigo bloco gelo", "bloco cristal gelo",
+
+    "ледяной блок", "ледяные блоки", "ice block", "ice blocks",
+    "замороженный блок", "скользкий блок", "холодный блок", "скользящий блок",
+    "враг ледяной блок", "кристаллический ледяной блок",
+
+    "冰块", "冰块们", "ice block", "ice blocks",
+    "冻结方块", "滑溜方块", "寒冷方块", "滑动方块", "敌人冰块", "水晶冰块", "冰川方块", "霜冻方块", "冰立方体",
+
+    "كتلة جليد", "كتل جليد", "ice block", "ice blocks",
+    "كتلة مجمدة", "كتلة زلقة", "كتلة باردة", "كتلة منزلة",
+    "عدو كتلة جليد", "كتلة جليد كريستال", "كتلة جليدية", "كتلة صقيع", "مكعب جليدي"
+  ],
+  "cloud_lakitu": [
+    "nube", "nubes", "cloud", "clouds", "nube lakitu", "nubes lakitu",
+    "lakitu cloud", "nube enemiga", "nube que flota", "enemigo nube flotante",
+
+    "cloud", "clouds", "lakitu cloud", "lakitu clouds", "enemy cloud", "floating cloud",
+    "cloud enemy", "airy cloud", "fluffy cloud", "sky cloud", "cumulus enemy",
+
+    "nuvem", "nuvens", "cloud", "clouds", "nuvem lakitu", "nuvens lakitu",
+    "lakitu cloud", "nuvem inimiga", "nuvem que flutua", "inimigo nuvem flutuante",
+
+    "облако", "облака", "cloud", "clouds", "облако лакиту", "облака лакиту",
+    "lakitu cloud", "враг облако", "парящее облако", "враг парящее облако",
+
+    "云", "云们", "cloud", "clouds", "拉奇图云", "拉奇图云们",
+    "lakitu cloud", "敌人云", "漂浮云", "敌人漂浮云", "空气云", "蓬松云", "天空云", "积云敌人",
+
+    "سحابة", "سحاب", "cloud", "clouds", "سحابة لاكويتو", "سحاب لاكويتو",
+    "lakitu cloud", "عدو سحابة", "سحابة عائمة", "عدو سحابة عائمة", "سحابة هوائية",
+    "سحابة رقيقة", "سحابة سماء", "عدو كومولوس"
+  ],
+  "door": [
+    "puerta", "puertas", "door", "doors", "puerta entrada", "puerta salida",
+    "entrada", "salida", "acceso", "portal", "portón", "puerta secreta",
+    "puerta escondida", "puerta bloqueada", "puerta con llave", "acceso puerta",
+    "puerta nivel", "puerta meta", "puerta final", "puerta jefe", "puerta castillo",
+    "puerta tesoro", "puerta bonus", "puerta extra", "puerta vida", "puerta 1up",
+    "puerta estrella", "puerta power", "puerta poder", "puerta magia", "puerta warp",
+    "puerta teletransporte", "puerta viaje", "puerta mundo", "puerta área", "puerta zona",
+
+    "door", "doors", "entrance", "exit", "gateway", "portal", "entry door",
+    "exit door", "secret door", "hidden door", "locked door", "key door",
+    "passage door", "level door", "goal door", "boss door", "castle door",
+    "treasure door", "bonus door", "extra door", "life door", "1up door",
+    "star door", "power door", "magic door", "warp door", "teleport door",
+    "travel door", "world door", "area door", "zone door", "main door",
+    "front door", "back door", "side door", "trap door", "magic portal",
+
+    "porta", "portas", "door", "doors", "porta entrada", "porta saída",
+    "entrada", "saída", "acesso", "portal", "portão", "porta secreta",
+    "porta escondida", "porta trancada", "porta com chave", "acesso porta",
+    "porta nível", "porta meta", "porta final", "porta chefe", "porta castelo",
+    "porta tesouro", "porta bônus", "porta extra", "porta vida", "porta 1up",
+    "porta estrela", "porta poder", "porta mágica", "porta warp", "porta teletransporte",
+
+    "дверь", "двери", "door", "doors", "вход", "выход", "портал",
+    "входная дверь", "выходная дверь", "секретная дверь", "скрытая дверь",
+    "запертая дверь", "дверь с ключом", "дверь уровня", "дверь цели",
+    "дверь босса", "дверь замка", "дверь сокровищ", "бонус дверь",
+    "дополнительная дверь", "дверь жизни", "звездная дверь", "дверь силы",
+    "магическая дверь", "дверь варпа", "телепорт дверь", "дверь мира",
+    "дверь зоны", "главная дверь", "ловушка дверь", "магический портал",
+
+    "门", "门们", "door", "doors", "入口", "出口", "门户", "传送门",
+    "秘密门", "隐藏门", "锁着的门", "钥匙门", "通道门", "关卡门",
+    "目标门", "头目门", "城堡门", "宝藏门", "奖励门", "额外门",
+    "生命门", "1up门", "星星门", "力量门", "魔法门", "传送门",
+    "旅行门", "世界门", "区域门", "主门", "前门", "后门", "侧门",
+    "陷阱门", "魔法传送门", "关卡入口", "关卡出口",
+
+    "باب", "أبواب", "door", "doors", "مدخل", "مخرج", "بوابة",
+    "مدخل باب", "مخرج باب", "باب سري", "باب مخفي", "باب مقفل",
+    "باب بمفتاح", "باب مستوى", "باب هدف", "باب زعيم", "باب قلعة",
+    "باب كنز", "باب مكافأة", "باب إضافي", "باب حياة", "باب 1up",
+    "باب نجمة", "باب قوة", "باب سحري", "باب وارب", "باب نقل",
+    "باب سفر", "باب عالم", "باب منطقة", "باب رئيسي", "باب أمامي",
+    "باب خلفي", "باب جانبي", "باب فخ", "بوابة سحرية"
+  ]
+}

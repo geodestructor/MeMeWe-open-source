@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212">
+
+    <LinearLayout
+        android:id="@+id/btnClose"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentStart="true"
+        android:layout_margin="8dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="?attr/selectableItemBackground"
+        android:padding="8dp"
+        android:clickable="true"
+        android:focusable="true">
+
+        <ImageView
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/img_flecha"
+            android:scaleType="fitCenter"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/layoutContent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:text="@string/download_success"
+            android:textColor="#FFCC00"
+            android:textSize="18sp"
+            android:gravity="center_horizontal"
+            android:textAlignment="center" />
+
+    <TextView
+        android:id="@+id/tvJsonPreview"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"/>
+
+        <TextView
+            android:id="@+id/tvLevelName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:gravity="center"
+            android:textColor="#FFFFFF"
+            android:text="@string/level_preview_title"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <FrameLayout
+            android:id="@+id/previewContainer"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <HorizontalScrollView
+                android:id="@+id/previewScroll"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+                android:background="#1A1A1A"
+                android:fillViewport="true">
+
+                <com.destructor_0_0.memewe.LevelPreviewView
+                    android:id="@+id/levelPreview"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent" />
+            </HorizontalScrollView>
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnZoomOut"
+                android:layout_width="64dp"
+                android:layout_height="48dp"
+                android:layout_marginEnd="24dp"
+                android:backgroundTint="#1E1E1E"
+                android:text="−"
+                android:textColor="#FFCC00"
+                android:textSize="24sp"
+                app:cornerRadius="24dp" />
+
+            <Button
+                android:id="@+id/btnZoomIn"
+                android:layout_width="64dp"
+                android:layout_height="48dp"
+                android:backgroundTint="#1E1E1E"
+                android:text="+"
+                android:textColor="#FFCC00"
+                android:textSize="24sp"
+                app:cornerRadius="24dp" />
+        </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_marginTop="15dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <Button
+            android:id="@+id/btnDownloadSWE"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/btn_download_swe"
+            android:backgroundTint="#00CCFF"
+            android:textColor="#000"/>
+
+        <Button
+            android:id="@+id/btnShareSWE"
+            android:layout_width="50dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="6dp"
+            android:backgroundTint="#00CCFF"
+            android:contentDescription="@string/btn_share_swe"
+            android:drawableTop="@android:drawable/ic_menu_share"/>
+
+    </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>
